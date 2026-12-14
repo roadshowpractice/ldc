@@ -1,0 +1,17 @@
+17:20:36  reversescrape latterdaychad -> /home/perl/repos/dl_wm/outputs/ig_timelines/latterdaychad_2026-12-13_reverse  (pause 3-7s, max 800 requests)
+17:20:45  login 1/1: instagram.cookies.haddamgoel.txt (ds_user_id 38012325418)
+17:21:01    page cursor looks like AQHTPsEB1jlM...-yMCXCnIeLKA9Q (len 90); variables keys ['__relay_internal__pv__PolarisLinksInMediaEnabledrelayprovider', '__relay_internal__pv__PolarisMultiCaptionCarouselEnabledrelayprovider', '__relay_internal__pv__PolarisProductTagIndicatorEnabledrelayprovider', '__relay_internal__pv__PolarisReelsRecoDebugOverlayEnabledrelayprovider', '__relay_internal__pv__PolarisSEOIsCrawlerrelayprovider', '__relay_internal__pv__PolarisShortDramaEnabledrelayprovider', '__relay_internal__pv__PolarisThreadsStyleCommentsEnabledrelayprovider', 'after', 'before', 'data', 'first', 'include_multi_captions', 'last', 'pass_links_in_media_enabled', 'pass_product_tag_indicator_enabled', 'username']
+17:21:01  timeline query captured (PolarisProfilePostsTabContentQuery_connection), user id 63045778357
+17:21:01    newest page: 12 posts 2026-12-08..2026-12-10
+17:21:02    replay with the page's own cursor: 12 posts 2026-12-07..2026-12-08
+17:21:02    the page cursor is an opaque token, so no made-up cursor on this route
+17:21:24    made-up cursor 'rest': HTTP 404 on the feed endpoint
+17:21:24  no way to jump by date for this login: paging back from the newest post instead (Instagram's own cursors), then writing oldest first
+17:23:01    paged back to 2026-06-05: 144 posts, requests 13
+17:23:16    paged past --from 2026-10-16: stopping (168 posts, requests 15)
+17:23:16  FIRST POST since --from: 2026-10-16 20:45:51 UTC  https://www.instagram.com/p/Dekahj5vp8D/
+17:23:16    collaborators: []  credits: []
+17:23:16    DATE MISMATCH Df5Xn--vJfE: taken_at 2026-11-18 22:04:47, id says 2026-11-18 20:31:04
+17:23:16    DATE MISMATCH Dgq_VsuhNBN: taken_at 2026-12-07 22:52:58, id says 2026-12-08 03:00:53
+17:23:16    DATE MISMATCH DgqIV2dh0nV: taken_at 2026-12-08 00:44:49, id says 2026-12-07 19:00:18
+17:23:17  done: 146 posts, 15 requests, reached_until; 3 date mismatches

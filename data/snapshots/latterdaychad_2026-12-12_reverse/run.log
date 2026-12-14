@@ -1,0 +1,9 @@
+13:19:39  reversescrape latterdaychad -> /home/perl/repos/dl_wm/outputs/ig_timelines/latterdaychad_2026-12-12_reverse  (pause 3-7s, max 800 requests)
+13:19:43  could not export a fresh cookie from ~/.config/google-chrome-goel/Default: /dl_wm/lib/python3.10/site-packages/yt_dlp/cookies.py", line 318, in _extract_chrome_cookies
+    raise FileNotFoundError(f'could not find {browser_name} cookies database in "{search_root}"')
+FileNotFoundError: could not find chrome cookies database in "/home/perl/.config/google-chrome-goel/Default"
+
+13:19:43  skipping instagram.cookies.haddamgoel.txt: 398 h old (stale; --stale-ok to use it)
+13:19:43  no logged-in Instagram cookie file found
+13:19:47  I NEED COOKIES: every login got stuck. Export a fresh one, e.g. bin/export_browser_cookies.py instagram.com conf/instagram.cookies.haddamgoel.txt ~/.config/google-chrome-goel/Default, then re-run with --from (none yet)
+13:19:47  done: 0 posts, 0 requests, I NEED COOKIES: every login is stuck. ; 0 date mismatches
