@@ -11,8 +11,8 @@ not the spec's proposed `projects/latterdaychad`).
 | Dataset | Records | Location | SHA256 / note |
 | --- | --- | --- | --- |
 | Instagram timeline snapshot 2026-10-16 | 2,394 posts | `data/snapshots/latterdaychad_timeline_2026-10-16.jsonl` (also backfire-tracking docs/data/ldc-timeline/, published JSONL) | 4f0a4d79d514d4288c59fbdaca169c4ceab744c5edb1ef59db2b6fb8545753c0 |
-| Instagram reversescrape 2026-12-12 (from 2026-10-16) | 146 posts | `data/snapshots/latterdaychad_2026-12-12_reverse/` (source: ~/repos/dl_wm/outputs/ig_timelines/) | incl. 2026-11-30 joint post DgYPELoBm2x |
-| Instagram reversescrape 2026-12-13 | see files | `data/snapshots/latterdaychad_2026-12-13_reverse/` | |
+| Instagram reversescrape 2026-12-12 PT (from 2026-10-16) | 146 posts | `data/snapshots/latterdaychad_2026-12-13_reverse/` (dir dated UTC; run 2026-12-13 01:20 UTC) | incl. 2026-11-30 joint post DgYPELoBm2x |
+| Instagram reversescrape attempt 2026-12-12 13:19 PT | 0 posts, cookies stuck | `data/snapshots/latterdaychad_2026-12-12_reverse/` | failed attempt, kept for record |
 | YouTube channel metadata 2026-12-13 | 119 videos (101 Shorts, 15 videos, 3 streams) | `data/youtube/yt_meta_2026-12-13_videos.jsonl/.tsv` (source: ~/repos/dl_wm/outputs/yt_meta_LatterDayChad_2026-12-13/) | 62 of 101 Shorts Dec 8-13; 32 in 40 min Dec 8 UTC |
 | YouTube Short files 2026-12-13 | 101 mp4, 2.1 GB | NOT in git: `/home/perl/repos/dl_wm/outputs/yt_shorts_LatterDayChad_2026-12-13/` | manifest+hashes in `data/youtube/shorts_2026-12-13_*`; 100x 1080x1920, Yd7YorUSt5w 720x1280 |
 | Working evidence ledger | 2,396 IDs | UNKNOWN locally — ChatGPT library file libfile_514a...; no local copy found | import pending; must contain DXQTcYlgZ5c, DdePda4xyAK |
