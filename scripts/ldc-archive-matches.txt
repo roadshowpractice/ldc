@@ -1,0 +1,4 @@
+/srv/agents/archive/2026-12-05/chromie_home/Desktop/agents/2026-11-13/chromie/fetch_request_C/work/live/ldc-from-the-first-post.html
+/srv/agents/archive/2026-12-05/chromie_home/Desktop/agents/2026-11-13/chromie/fetch_request_C/work/live/data/ldc-timeline/latterdaychad_timeline_2026-10-16.jsonl
+/srv/agents/archive/2026-12-05/chromie_home/Desktop/agents/2026-11-13/chromie/fetch_request_C/work/repo/docs/ldc-from-the-first-post.html
+/srv/agents/archive/2026-12-05/chromie_home/Desktop/agents/2026-11-13/chromie/fetch_request_C/work/repo/docs/data/ldc-timeline/latterdaychad_timeline_2026-10-16.jsonl

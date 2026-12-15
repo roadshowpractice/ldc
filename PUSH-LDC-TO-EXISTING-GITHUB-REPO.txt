@@ -1,0 +1,10 @@
+# daystromjohn-wq/ldc already exists on GitHub (empty, no README).
+# gh repo create failed with "Name already exists", so nothing pushed yet.
+# Run in HOGAN terminal. Prepared by Ziggy 2026-12-14.
+
+cd /srv/agents/projects/ldc/checkouts/perl
+git remote add github https://github.com/daystromjohn-wq/ldc.git
+git push github main
+
+# Witness: push output shows main -> main; then:
+gh repo view daystromjohn-wq/ldc

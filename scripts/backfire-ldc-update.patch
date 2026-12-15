@@ -1,0 +1,58 @@
+diff --git a/docs/index.html b/docs/index.html
+index 03a51ee..9c863da 100644
+--- a/docs/index.html
++++ b/docs/index.html
+@@ -40,7 +40,7 @@
+ <li><a href="tb-collabs.html">Mostly other accounts' posts</a>: every @timballard89 Instagram collab in time order, with owners; 1,004 posts, 423 accounts, 709 of the posts owned by the other account. With sound.</li>
+ <li><a href="black-hole-sun.html">Black hole sun</a>: Latter-Day Avenger's grid with every post's owner; 27 of 334 posts are borrowed.</li>
+ <li><a href="pluto-mr-right.html">The early provenance of Pluto's Mr. Right</a>: Justin Riggs on The Imagination Podcast, three episodes, one headshot; fingerprints, crops and a replication script.</li>
+-<li><a href="ldc-from-the-first-post.html">Latter Day Chad, from the first post</a>: every post on his Instagram grid back to the first one, 2,394 posts, with the full list.</li>
++<li><a href="ldc-from-the-first-post.html">Latter Day Chad, from the first post</a>: October snapshot of 2,394 posts and a <a href="ldc-from-the-first-post.html#archive-update">December update</a> documenting two additional IDs.</li>
+ <li><a href="name-tag-test.html">The Name-Tag Test</a>: the same math in plain English, with a sign-in sheet you can try yourself.</li>
+ <li><a href="sun-moon-starlink.html">Sun, Moon and Starlink</a>: all 492 Ballard collaborations through group theory: 73 one-of-a-kind accounts, 99 interchangeable.</li>
+ <li><a href="automorphism-group.html">Automorphism Group of the Incidence Structure and Its Orbits</a>: the same results as mathematics (orbit-stabilizer, Burnside, wreath products from pendant stars). Not yet peer reviewed.</li>
+diff --git a/docs/ldc-from-the-first-post.html b/docs/ldc-from-the-first-post.html
+index dc9f901..f0ae11c 100644
+--- a/docs/ldc-from-the-first-post.html
++++ b/docs/ldc-from-the-first-post.html
+@@ -1,7 +1,7 @@
+ <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+-<meta name="description" content="Every post on Latter Day Chad's Instagram grid, oldest first: 2,394 posts from Nov 24, 2023, captured Oct 16, 2026, metadata only.">
++<meta name="description" content="Latter Day Chad's Instagram archive: 2,394 posts in the October snapshot and two separately documented posts, for 2,396 known IDs.">
+ <meta property="og:type" content="article"><meta property="og:title" content="Latter Day Chad, from the first post">
+-<meta property="og:description" content="2,394 posts from Nov 24, 2023 to Oct 15, 2026, oldest first. Metadata only, from Instagram's own post data.">
++<meta property="og:description" content="2,394 posts in the October snapshot, covering Nov 24, 2023 through Oct 15, 2026, plus two posts documented in earlier captures.">
+ <meta property="og:url" content="https://antmerrill.github.io/backfire-tracking/ldc-from-the-first-post.html"><meta property="og:image" content="https://antmerrill.github.io/backfire-tracking/img/ldc/ldc-from-the-first-post-2026-10-16_113029.png">
+ <meta property="og:image:width" content="1600"><meta property="og:image:height" content="900"><meta name="twitter:card" content="summary_large_image">
+ <title>Latter Day Chad, from the first post — Backfire tracking</title>
+@@ -79,9 +79,18 @@ td small{color:var(--muted);font-size:12px}
+ <header>
+   <div class="eyebrow">Instagram · captured October 16, 2026</div>
+   <h1>Latter Day Chad, from the first post</h1>
+-  <p class="lede">Every post on <b>@latterdaychad</b>'s Instagram grid, read back to the first one, so the record holds even if posts disappear. Posts do: one of the seven group posts was deleted this month.</p>
++  <p class="lede">The October snapshot of <b>@latterdaychad</b>'s Instagram grid goes back to the first post. The <a href="#archive-update">December update</a> adds two separately documented posts.</p>
+   <div class="meta">metadata only · Instagram's own post data · no media downloaded · accounts named by public handle · <a href="data/ldc-timeline/latterdaychad_timeline_2026-10-16.jsonl">the full list</a></div>
+ </header>
++<section aria-labelledby="archive-update">
++  <h2 id="archive-update">Archive update · December 2026</h2>
++  <p>The October 16 snapshot contains <b>2,394 posts</b> dated November 24, 2023 through October 15, 2026 UTC. Two posts documented separately bring the archive to <b>2,396 known post IDs</b>. Both fall within the October timeline’s date range. The latest grid capture is pending review.</p>
++  <ul>
++    <li><a href="https://www.instagram.com/p/DXQTcYlgZ5c/"><code>DXQTcYlgZ5c</code></a> · April 18, 2026 at 01:34 UTC. The recorded uploader was <b>@latterdayavenger</b>. This post, B7, appeared in the <a href="https://github.com/AntMerrill/backfire-tracking/blob/main/docs/data/who-went-first/ldc_posts_tied_to_ballard.csv">October 4 grid observation</a> and was absent from the October 16 export.</li>
++    <li><a href="https://www.instagram.com/p/DdePda4xyAK/"><code>DdePda4xyAK</code></a> · September 19, 2026 at 14:50 UTC. The October 17 capture recorded <b>@timballard89</b> as owner and <b>@latterdaychad</b> as a listed collaborator. See the <a href="https://ldc-archive-update.sandyspruce3.chatgpt.site/#additions">published archive notes</a>.</li>
++  </ul>
++</section>
++<h2 id="october-snapshot">October 16 snapshot</h2>
+ <div class="cards">
+   <div class="card"><b>2,394</b><span>posts captured</span></div>
+   <div class="card"><b class="g">Nov 24, 2023</b><span>first post</span></div>
+@@ -104,8 +113,8 @@ td small{color:var(--muted);font-size:12px}
+ <p><a href="https://www.instagram.com/p/C0CwMWqvJhg/">instagram.com/p/C0CwMWqvJhg</a> · November 24, 2023, 20:59 UTC · no collaborators, no one credited. The first post with a collaborator came on Mar 17, 2024.</p>
+ 
+ <h2>The seven group posts</h2>
+-<p>The seven posts of <a href="who-went-first.html">Who went first</a> credit Latter Day Chad and Ballard together. Six are on his grid today, with the same codes and times to the second. The seventh is gone.</p>
+-<div class="tablewrap"><table><tr><th>post</th><th>posted</th><th>on Oct 16</th></tr><tr><td>B1</td><td>Feb 18, 2026</td><td>on his grid</td></tr><tr><td>B2</td><td>Feb 20, 2026</td><td>on his grid</td></tr><tr><td>B3</td><td>Feb 22, 2026</td><td>on his grid</td></tr><tr><td>B4</td><td>Feb 25, 2026</td><td>on his grid</td></tr><tr><td>B5</td><td>Mar 30, 2026</td><td>on his grid</td></tr><tr><td>B6</td><td>Apr 10, 2026</td><td>on his grid</td></tr><tr><td>B7</td><td>Apr 18, 2026</td><td><b>gone</b> (deleted between Oct 5 and Oct 11)</td></tr></table></div>
++<p>The seven posts of <a href="who-went-first.html">Who went first</a> credit Latter Day Chad and Ballard together. Six appeared in the October 16 grid export with the same codes and times to the second. B7 was absent from that export.</p>
++<div class="tablewrap"><table><tr><th>post</th><th>posted</th><th>on Oct 16</th></tr><tr><td>B1</td><td>Feb 18, 2026</td><td>on his grid</td></tr><tr><td>B2</td><td>Feb 20, 2026</td><td>on his grid</td></tr><tr><td>B3</td><td>Feb 22, 2026</td><td>on his grid</td></tr><tr><td>B4</td><td>Feb 25, 2026</td><td>on his grid</td></tr><tr><td>B5</td><td>Mar 30, 2026</td><td>on his grid</td></tr><tr><td>B6</td><td>Apr 10, 2026</td><td>on his grid</td></tr><tr><td>B7</td><td>Apr 18, 2026</td><td>absent from the export</td></tr></table></div>
+ 
+ <h2>Who is on his posts</h2>
+ <p><b>1,227</b> of the 2,394 posts list at least one collaborator, <b>152</b> accounts in all. <b>195</b> captions credit an account with @. The ten most frequent collaborators:</p>

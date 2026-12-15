@@ -1,0 +1,15 @@
+# Push LDC repo to GitHub as daystromjohn-wq
+# Run in HOGAN terminal (Hogan owns this project). Prepared by Ziggy 2026-12-14.
+# Verified done already: ldc-agents group (hogan,perl,claude,opie),
+# project owned hogan:ldc-agents setgid, gh 2.46.0 installed.
+
+# 1. Identity must say daystromjohn-wq. If not logged in: gh auth login
+gh auth status
+
+# 2. Create private repo and push (run from this directory)
+cd /srv/agents/projects/ldc/checkouts/perl
+gh repo create daystromjohn-wq/ldc --private --source=. --remote=github --push
+
+# 3. Witness
+git log --oneline -3
+gh repo view daystromjohn-wq/ldc

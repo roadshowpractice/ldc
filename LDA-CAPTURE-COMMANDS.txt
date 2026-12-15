@@ -1,0 +1,23 @@
+# Capture @latterdayavenger from a login he has NOT kill-filed
+# Prepared by Ziggy 2026-12-14. Finding: LDA publicly live (verified, 26,556
+# followers, logged-out check 2026-12-14 15:21 PT) but unavailable to the
+# haddamgoel capture login since 2026-12-12 — account blocked, not cookie stale.
+# A fresh haddamgoel cookie will NOT help. Use a different account.
+
+# 1. At the laptop: log into instagram.com in Chrome as the chosen account
+#    (one LDA has not kill-filed; expect he may kill-file it after a full scrape).
+#    Note which Chrome profile dir that login lives in.
+
+# 2. Export its cookies (replace <name> and profile path):
+cd ~/repos/dl_wm
+~/micromamba/envs/dl_wm/bin/python bin/export_browser_cookies.py instagram.com conf/instagram.cookies.<name>.txt ~/.config/google-chrome-<profile>/Default
+
+# 3. Check the cookie file (names only, no values printed):
+~/micromamba/envs/dl_wm/bin/python bin/check_cookie_file.py conf/instagram.cookies.<name>.txt
+
+# 4. Capture LDA from Oct 13, 2026 (S_h holdings date) to today:
+~/micromamba/envs/dl_wm/bin/python bin/reversescrape.py latterdayavenger --from 2026-10-13 --cookies conf/instagram.cookies.<name>.txt --stale-ok --no-fresh
+
+# Output: ~/repos/dl_wm/outputs/ig_timelines/latterdayavenger_<date>_reverse/
+# Witness: summary.json posts > 0. Then tell Ziggy; merge into LDC repo +
+# update holdings map. Do NOT publish "LDA gone" — he is live, haddamgoel is blocked.
