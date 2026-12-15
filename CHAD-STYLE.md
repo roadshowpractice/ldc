@@ -74,3 +74,8 @@ LDC repo (daystromjohn-wq/ldc) as CHAD-STYLE.md at repo root, so any
 robot cloning the holdings gets the scheme with the data. Mirror in
 dl_wm docs/ alongside description-template-method.md if Justin wants
 the toolchain to carry it too.
+
+## Figure correction (Justin, Dec 14, 2026)
+Chad is NOT 240 lbs and NOT brown. Smaller, slighter, softer — a pussy
+in a leather jacket. Colors from holdings: black worn vintage leather
+jacket, black shirt, dark pants, black belt. Brown is wrong for Chad.
