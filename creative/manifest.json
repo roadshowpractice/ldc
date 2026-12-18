@@ -1,0 +1,4080 @@
+{
+  "snapshot_date": "2026-12-18",
+  "assets": [
+    {
+      "path": "creative/CHAD-STYLE.md",
+      "sha256": "9658bea86f977c94e5f67fb23555a7727e96ff3f91d5f28112a58a29209ce2b7",
+      "bytes": 4811,
+      "classification": "creative_archive_metadata",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/CHAD-STYLE.md"
+        }
+      ]
+    },
+    {
+      "path": "creative/backgrounds/37423592b4f0-lone-influencer-on-the-crimson-wall.png",
+      "sha256": "37423592b4f0ecd867f89c23f331cfcbe84f94d83913f1b7afb246c65f6e249f",
+      "bytes": 2298564,
+      "classification": "generated_illustration",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/backgrounds/37423592b4f0-lone-influencer-on-the-crimson-wall.png",
+          "original_metadata": {
+            "id": "sha256:37423592b4f0ecd867f89c23f331cfcbe84f94d83913f1b7afb246c65f6e249f",
+            "sha256": "37423592b4f0ecd867f89c23f331cfcbe84f94d83913f1b7afb246c65f6e249f",
+            "path": "backgrounds/37423592b4f0-lone-influencer-on-the-crimson-wall.png",
+            "bytes": 2298564,
+            "title": "Lone influencer on the crimson wall",
+            "category": "backgrounds",
+            "provenance_class": "generated_illustration",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_77079e449b208191a54bb340eba7f779",
+                "file_id": "file_0000000093a082a7a6775e06bb5e66ec",
+                "library_path": "/Lone influencer on the crimson wall.png",
+                "created_at": "2026-12-15T04:07:19.694276+00:00",
+                "modified_at": "2026-12-15T04:07:19.694276+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_77079e449b208191a54bb340eba7f779&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "original_name": "Lone influencer on the crimson wall.png"
+              },
+              {
+                "type": "library",
+                "library_file_id": "libfile_22a75e8d7b70819186250cc228cb1bac",
+                "file_id": "file_00000000809481fd8443e3ef4de8ce06",
+                "library_path": "/chad-crimson-wall-background.png",
+                "created_at": "2026-12-15T04:08:02.016777+00:00",
+                "modified_at": "2026-12-15T04:08:02.016777+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_22a75e8d7b70819186250cc228cb1bac&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "original_name": "chad-crimson-wall-background.png"
+              },
+              {
+                "type": "library",
+                "library_file_id": "libfile_584c518951b08191844090dca4b5039a",
+                "file_id": "file_0000000099e481fd8d103eaf6ade3b70",
+                "library_path": "/32-chads-on-a-wall-handoff.tar",
+                "created_at": "2026-12-15T04:26:01.400480+00:00",
+                "modified_at": "2026-12-15T04:26:01.400480+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_584c518951b08191844090dca4b5039a&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-on-a-wall-handoff.tar",
+                "member": "32-chads-on-a-wall-handoff/references/chad-crimson-wall-background.png",
+                "original_name": "32-chads-on-a-wall-handoff/references/chad-crimson-wall-background.png"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null,
+            "dimensions_px": [
+              1536,
+              1024
+            ]
+          }
+        },
+        {
+          "archive": "chad-creative-assets.tar.gz",
+          "member": "Downloads/chad-crimson-wall-background.png"
+        }
+      ]
+    },
+    {
+      "path": "creative/backgrounds/461afcab2418-chrome-megaphone-paper-storm.png",
+      "sha256": "461afcab241893f6e7066fd028a96a1218e44336fb06df5f5f60ee120524dc7d",
+      "bytes": 1942486,
+      "classification": "generated_illustration",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/backgrounds/461afcab2418-chrome-megaphone-paper-storm.png",
+          "original_metadata": {
+            "id": "sha256:461afcab241893f6e7066fd028a96a1218e44336fb06df5f5f60ee120524dc7d",
+            "sha256": "461afcab241893f6e7066fd028a96a1218e44336fb06df5f5f60ee120524dc7d",
+            "path": "backgrounds/461afcab2418-chrome-megaphone-paper-storm.png",
+            "bytes": 1942486,
+            "title": "Chrome Megaphone Paper Storm",
+            "category": "backgrounds",
+            "provenance_class": "generated_illustration",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_341142190dd88191bd4a194dee75f1d4",
+                "file_id": "file_000000001d6882a79e8e8abeefb88af3",
+                "library_path": "/Chrome Megaphone Paper Storm.png",
+                "created_at": "2026-12-15T06:25:27.553846+00:00",
+                "modified_at": "2026-12-15T06:25:27.553846+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_341142190dd88191bd4a194dee75f1d4&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "original_name": "Chrome Megaphone Paper Storm.png"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null,
+            "dimensions_px": [
+              1672,
+              941
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/backgrounds/4bb08d5b641d-low-poly-basement-podcast-studio.png",
+      "sha256": "4bb08d5b641d56dfd0e578e49a17b1d4dc76cd65e98e17e0988fb8a3f2384d17",
+      "bytes": 1975103,
+      "classification": "generated_illustration",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/backgrounds/4bb08d5b641d-low-poly-basement-podcast-studio.png",
+          "original_metadata": {
+            "id": "sha256:4bb08d5b641d56dfd0e578e49a17b1d4dc76cd65e98e17e0988fb8a3f2384d17",
+            "sha256": "4bb08d5b641d56dfd0e578e49a17b1d4dc76cd65e98e17e0988fb8a3f2384d17",
+            "path": "backgrounds/4bb08d5b641d-low-poly-basement-podcast-studio.png",
+            "bytes": 1975103,
+            "title": "Low-Poly Basement Podcast Studio",
+            "category": "backgrounds",
+            "provenance_class": "generated_illustration",
+            "style": null,
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_e2abb9de32648191ae3adc06d86a01ea",
+                "file_id": "file_000000005b68820f8949d24de7e56a83",
+                "library_path": "/Low-Poly Basement Podcast Studio.png",
+                "created_at": "2026-12-11T04:58:37.340992+00:00",
+                "modified_at": "2026-12-08T00:47:26.222032+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_e2abb9de32648191ae3adc06d86a01ea&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "original_name": "Low-Poly Basement Podcast Studio.png"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null,
+            "dimensions_px": [
+              1672,
+              941
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/backgrounds/62e118c6e991-crimson-ashlar-wall-under-storm-clouds.png",
+      "sha256": "62e118c6e9911622b4cddc0bcc05b05e5fa0e70b77aa944b64d6e35acc52e39d",
+      "bytes": 2198816,
+      "classification": "generated_illustration",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/backgrounds/62e118c6e991-crimson-ashlar-wall-under-storm-clouds.png",
+          "original_metadata": {
+            "id": "sha256:62e118c6e9911622b4cddc0bcc05b05e5fa0e70b77aa944b64d6e35acc52e39d",
+            "sha256": "62e118c6e9911622b4cddc0bcc05b05e5fa0e70b77aa944b64d6e35acc52e39d",
+            "path": "backgrounds/62e118c6e991-crimson-ashlar-wall-under-storm-clouds.png",
+            "bytes": 2198816,
+            "title": "Crimson Ashlar Wall Under Storm Clouds",
+            "category": "backgrounds",
+            "provenance_class": "generated_illustration",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_2ff30db9199481918ec3ef12f33fc372",
+                "file_id": "file_000000003e5082a7b5f45c0d3f5f554b",
+                "library_path": "/Crimson Ashlar Wall Under Storm Clouds.png",
+                "created_at": "2026-12-15T04:21:51.108842+00:00",
+                "modified_at": "2026-12-15T04:21:51.108842+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_2ff30db9199481918ec3ef12f33fc372&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "original_name": "Crimson Ashlar Wall Under Storm Clouds.png"
+              },
+              {
+                "type": "library",
+                "library_file_id": "libfile_584c518951b08191844090dca4b5039a",
+                "file_id": "file_0000000099e481fd8d103eaf6ade3b70",
+                "library_path": "/32-chads-on-a-wall-handoff.tar",
+                "created_at": "2026-12-15T04:26:01.400480+00:00",
+                "modified_at": "2026-12-15T04:26:01.400480+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_584c518951b08191844090dca4b5039a&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-on-a-wall-handoff.tar",
+                "member": "32-chads-on-a-wall-handoff/artwork/32-chads-on-a-wall/crimson-wall-plate.png",
+                "original_name": "32-chads-on-a-wall-handoff/artwork/32-chads-on-a-wall/crimson-wall-plate.png"
+              },
+              {
+                "type": "library",
+                "library_file_id": "libfile_2884db294ac8819186ebaa903b0f0cce",
+                "file_id": "file_00000000beec81fd810e5e686cf58422",
+                "library_path": "/32-chads-on-a-wall-repo-kit.zip",
+                "created_at": "2026-12-15T04:21:38.358501+00:00",
+                "modified_at": "2026-12-15T04:21:38.358501+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_2884db294ac8819186ebaa903b0f0cce&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-on-a-wall-repo-kit.zip",
+                "member": "artwork/32-chads-on-a-wall/crimson-wall-plate.png",
+                "original_name": "artwork/32-chads-on-a-wall/crimson-wall-plate.png"
+              }
+            ],
+            "prompt_path": "prompts/35b62148397a-image-prompts.md",
+            "parent_sha256": "37423592b4f0ecd867f89c23f331cfcbe84f94d83913f1b7afb246c65f6e249f",
+            "dimensions_px": [
+              1672,
+              941
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/backgrounds/68f2e2d42443-chrome-microphone-in-a-crimson-soundstorm.png",
+      "sha256": "68f2e2d42443eba1ccfa8488aa6da8042de373ca5c9e06a37637480a70129935",
+      "bytes": 2388107,
+      "classification": "generated_illustration",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/backgrounds/68f2e2d42443-chrome-microphone-in-a-crimson-soundstorm.png",
+          "original_metadata": {
+            "id": "sha256:68f2e2d42443eba1ccfa8488aa6da8042de373ca5c9e06a37637480a70129935",
+            "sha256": "68f2e2d42443eba1ccfa8488aa6da8042de373ca5c9e06a37637480a70129935",
+            "path": "backgrounds/68f2e2d42443-chrome-microphone-in-a-crimson-soundstorm.png",
+            "bytes": 2388107,
+            "title": "Chrome microphone in a crimson soundstorm",
+            "category": "backgrounds",
+            "provenance_class": "generated_illustration",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_44c04a2abc308191a66370d0e2e5b2cc",
+                "file_id": "file_0000000039d882a7b5e1f4a8ed831d09",
+                "library_path": "/Chrome microphone in a crimson soundstorm.png",
+                "created_at": "2026-12-15T06:25:25.197322+00:00",
+                "modified_at": "2026-12-15T06:25:25.197322+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_44c04a2abc308191a66370d0e2e5b2cc&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "original_name": "Chrome microphone in a crimson soundstorm.png"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null,
+            "dimensions_px": [
+              1672,
+              941
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/backgrounds/6d006de97666-lone-broadcaster-above-the-crimson-wall.png",
+      "sha256": "6d006de97666b508aa29868c08e56fecbb7e13e0cf8a174a791d91cf8aec5107",
+      "bytes": 2129960,
+      "classification": "generated_illustration",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/backgrounds/6d006de97666-lone-broadcaster-above-the-crimson-wall.png",
+          "original_metadata": {
+            "id": "sha256:6d006de97666b508aa29868c08e56fecbb7e13e0cf8a174a791d91cf8aec5107",
+            "sha256": "6d006de97666b508aa29868c08e56fecbb7e13e0cf8a174a791d91cf8aec5107",
+            "path": "backgrounds/6d006de97666-lone-broadcaster-above-the-crimson-wall.png",
+            "bytes": 2129960,
+            "title": "Lone Broadcaster Above the Crimson Wall",
+            "category": "backgrounds",
+            "provenance_class": "generated_illustration",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_fcb57385d7c08191afbdbc27c63b0136",
+                "file_id": "file_00000000c2a082a78a49318eb5096746",
+                "library_path": "/Lone Broadcaster Above the Crimson Wall.png",
+                "created_at": "2026-12-15T04:16:09.663593+00:00",
+                "modified_at": "2026-12-15T04:16:09.663593+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_fcb57385d7c08191afbdbc27c63b0136&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "original_name": "Lone Broadcaster Above the Crimson Wall.png"
+              },
+              {
+                "type": "library",
+                "library_file_id": "libfile_584c518951b08191844090dca4b5039a",
+                "file_id": "file_0000000099e481fd8d103eaf6ade3b70",
+                "library_path": "/32-chads-on-a-wall-handoff.tar",
+                "created_at": "2026-12-15T04:26:01.400480+00:00",
+                "modified_at": "2026-12-15T04:26:01.400480+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_584c518951b08191844090dca4b5039a&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-on-a-wall-handoff.tar",
+                "member": "32-chads-on-a-wall-handoff/artwork/32-chads-on-a-wall/lone-broadcaster-above-the-crimson-wall.png",
+                "original_name": "32-chads-on-a-wall-handoff/artwork/32-chads-on-a-wall/lone-broadcaster-above-the-crimson-wall.png"
+              },
+              {
+                "type": "library",
+                "library_file_id": "libfile_2884db294ac8819186ebaa903b0f0cce",
+                "file_id": "file_00000000beec81fd810e5e686cf58422",
+                "library_path": "/32-chads-on-a-wall-repo-kit.zip",
+                "created_at": "2026-12-15T04:21:38.358501+00:00",
+                "modified_at": "2026-12-15T04:21:38.358501+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_2884db294ac8819186ebaa903b0f0cce&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-on-a-wall-repo-kit.zip",
+                "member": "artwork/32-chads-on-a-wall/lone-broadcaster-above-the-crimson-wall.png",
+                "original_name": "artwork/32-chads-on-a-wall/lone-broadcaster-above-the-crimson-wall.png"
+              }
+            ],
+            "prompt_path": "prompts/35b62148397a-image-prompts.md",
+            "parent_sha256": "37423592b4f0ecd867f89c23f331cfcbe84f94d83913f1b7afb246c65f6e249f",
+            "dimensions_px": [
+              1536,
+              1024
+            ],
+            "recovered_user_request": "check our repo and get the flock of chads stylized like you did before...."
+          }
+        },
+        {
+          "archive": "chad-creative-assets.tar.gz",
+          "member": "Downloads/Lone Broadcaster Above the Crimson Wall.png"
+        }
+      ]
+    },
+    {
+      "path": "creative/backgrounds/aafe9775c337-crimson-book-unleashes-cinematic-frames.png",
+      "sha256": "aafe9775c337caa7a62eb609aa0880d77847810e70baf47ffedb19518e7e6d40",
+      "bytes": 2159047,
+      "classification": "generated_illustration",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/backgrounds/aafe9775c337-crimson-book-unleashes-cinematic-frames.png",
+          "original_metadata": {
+            "id": "sha256:aafe9775c337caa7a62eb609aa0880d77847810e70baf47ffedb19518e7e6d40",
+            "sha256": "aafe9775c337caa7a62eb609aa0880d77847810e70baf47ffedb19518e7e6d40",
+            "path": "backgrounds/aafe9775c337-crimson-book-unleashes-cinematic-frames.png",
+            "bytes": 2159047,
+            "title": "Crimson book unleashes cinematic frames",
+            "category": "backgrounds",
+            "provenance_class": "generated_illustration",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_36cc80ff3fc08191b3e6aa16a22e2ed9",
+                "file_id": "file_0000000040d482a7864ea792db142cd5",
+                "library_path": "/Crimson book unleashes cinematic frames.png",
+                "created_at": "2026-12-15T06:25:26.344027+00:00",
+                "modified_at": "2026-12-15T06:25:26.344027+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_36cc80ff3fc08191b3e6aa16a22e2ed9&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "original_name": "Crimson book unleashes cinematic frames.png"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null,
+            "dimensions_px": [
+              1672,
+              941
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/backgrounds/d751d338cfa3-chrome-cabinet-descends-into-crimson-bunker.png",
+      "sha256": "d751d338cfa3cbed24a2ae8861eaef43b493c94b13497bdd5a909a27fcb2d563",
+      "bytes": 2207644,
+      "classification": "generated_illustration",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/backgrounds/d751d338cfa3-chrome-cabinet-descends-into-crimson-bunker.png",
+          "original_metadata": {
+            "id": "sha256:d751d338cfa3cbed24a2ae8861eaef43b493c94b13497bdd5a909a27fcb2d563",
+            "sha256": "d751d338cfa3cbed24a2ae8861eaef43b493c94b13497bdd5a909a27fcb2d563",
+            "path": "backgrounds/d751d338cfa3-chrome-cabinet-descends-into-crimson-bunker.png",
+            "bytes": 2207644,
+            "title": "Chrome Cabinet Descends into Crimson Bunker",
+            "category": "backgrounds",
+            "provenance_class": "generated_illustration",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_78c855fd2a1c81918f5ac3d625db8336",
+                "file_id": "file_00000000adb882a7b99056c4b3122ef5",
+                "library_path": "/Chrome Cabinet Descends into Crimson Bunker.png",
+                "created_at": "2026-12-15T06:25:25.798557+00:00",
+                "modified_at": "2026-12-15T06:25:25.798557+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_78c855fd2a1c81918f5ac3d625db8336&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "original_name": "Chrome Cabinet Descends into Crimson Bunker.png"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null,
+            "dimensions_px": [
+              1672,
+              941
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/backgrounds/f8f32fc47acb-crowned-film-reel-in-a-chrome-vault.png",
+      "sha256": "f8f32fc47acbd6cf7de741e7d14141404c7f0b596d66e7768c44e93f082f4d9b",
+      "bytes": 2189421,
+      "classification": "generated_illustration",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/backgrounds/f8f32fc47acb-crowned-film-reel-in-a-chrome-vault.png",
+          "original_metadata": {
+            "id": "sha256:f8f32fc47acbd6cf7de741e7d14141404c7f0b596d66e7768c44e93f082f4d9b",
+            "sha256": "f8f32fc47acbd6cf7de741e7d14141404c7f0b596d66e7768c44e93f082f4d9b",
+            "path": "backgrounds/f8f32fc47acb-crowned-film-reel-in-a-chrome-vault.png",
+            "bytes": 2189421,
+            "title": "Crowned film reel in a chrome vault",
+            "category": "backgrounds",
+            "provenance_class": "generated_illustration",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_b6c58e8b81cc8191b4d55168b394f531",
+                "file_id": "file_00000000219882a7967408cdf374129a",
+                "library_path": "/Crowned film reel in a chrome vault.png",
+                "created_at": "2026-12-15T06:25:27.010699+00:00",
+                "modified_at": "2026-12-15T06:25:27.010699+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_b6c58e8b81cc8191b4d55168b394f531&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "original_name": "Crowned film reel in a chrome vault.png"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null,
+            "dimensions_px": [
+              1672,
+              941
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/canvases/02aedb5e6385-32-chads-on-a-wall.png",
+      "sha256": "02aedb5e63857d4a0004d21590dafc50340e19e6de7de9f8b44a9faeec14b7d8",
+      "bytes": 2563491,
+      "classification": "editorial_or_documentary_composite",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/canvases/02aedb5e6385-32-chads-on-a-wall.png",
+          "original_metadata": {
+            "id": "sha256:02aedb5e63857d4a0004d21590dafc50340e19e6de7de9f8b44a9faeec14b7d8",
+            "sha256": "02aedb5e63857d4a0004d21590dafc50340e19e6de7de9f8b44a9faeec14b7d8",
+            "path": "canvases/02aedb5e6385-32-chads-on-a-wall.png",
+            "bytes": 2563491,
+            "title": "32-chads-on-a-wall",
+            "category": "canvases",
+            "provenance_class": "editorial_or_documentary_composite",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_03d7f9fef13881919a4796933e8f885c",
+                "file_id": "file_00000000850c82a7b7dd6a1bf193dac9",
+                "library_path": "/32-chads-on-a-wall.png",
+                "created_at": "2026-12-15T04:21:35.404555+00:00",
+                "modified_at": "2026-12-15T04:21:35.404555+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_03d7f9fef13881919a4796933e8f885c&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "original_name": "32-chads-on-a-wall.png"
+              },
+              {
+                "type": "library",
+                "library_file_id": "libfile_584c518951b08191844090dca4b5039a",
+                "file_id": "file_0000000099e481fd8d103eaf6ade3b70",
+                "library_path": "/32-chads-on-a-wall-handoff.tar",
+                "created_at": "2026-12-15T04:26:01.400480+00:00",
+                "modified_at": "2026-12-15T04:26:01.400480+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_584c518951b08191844090dca4b5039a&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-on-a-wall-handoff.tar",
+                "member": "32-chads-on-a-wall-handoff/artwork/32-chads-on-a-wall/32-chads-on-a-wall.png",
+                "original_name": "32-chads-on-a-wall-handoff/artwork/32-chads-on-a-wall/32-chads-on-a-wall.png"
+              },
+              {
+                "type": "library",
+                "library_file_id": "libfile_2884db294ac8819186ebaa903b0f0cce",
+                "file_id": "file_00000000beec81fd810e5e686cf58422",
+                "library_path": "/32-chads-on-a-wall-repo-kit.zip",
+                "created_at": "2026-12-15T04:21:38.358501+00:00",
+                "modified_at": "2026-12-15T04:21:38.358501+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_2884db294ac8819186ebaa903b0f0cce&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-on-a-wall-repo-kit.zip",
+                "member": "artwork/32-chads-on-a-wall/32-chads-on-a-wall.png",
+                "original_name": "artwork/32-chads-on-a-wall/32-chads-on-a-wall.png"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null,
+            "dimensions_px": [
+              1920,
+              1080
+            ]
+          }
+        },
+        {
+          "archive": "chad-creative-assets.tar.gz",
+          "member": "Downloads/32-chads-on-a-wall.png"
+        }
+      ]
+    },
+    {
+      "path": "creative/canvases/09f835f4f19c-which-clone-is-earlier.html",
+      "sha256": "09f835f4f19c7ddc21a2d0784edff69cdb15e3f214d11879571631b2d6a688c7",
+      "bytes": 2332,
+      "classification": "editorial_or_documentary_composite",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/canvases/09f835f4f19c-which-clone-is-earlier.html",
+          "original_metadata": {
+            "id": "sha256:09f835f4f19c7ddc21a2d0784edff69cdb15e3f214d11879571631b2d6a688c7",
+            "sha256": "09f835f4f19c7ddc21a2d0784edff69cdb15e3f214d11879571631b2d6a688c7",
+            "path": "canvases/09f835f4f19c-which-clone-is-earlier.html",
+            "bytes": 2332,
+            "title": "which-clone-is-earlier",
+            "category": "canvases",
+            "provenance_class": "editorial_or_documentary_composite",
+            "style": null,
+            "sources": [
+              {
+                "type": "github",
+                "repository": "roadshowpractice/roadshowpractice.github.io",
+                "repo_path": "which-clone-is-earlier.html",
+                "git_blob_sha": "0b906c055669d1053657b0a1330fe8ba0c0c7e83",
+                "url": "https://github.com/roadshowpractice/roadshowpractice.github.io/blob/HEAD/which-clone-is-earlier.html",
+                "created_at": null,
+                "original_name": "which-clone-is-earlier.html"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/canvases/0edc274e356c-32-chads-provenance-canvases.pdf",
+      "sha256": "0edc274e356caa1dcee0b2f3453f226bc333f80355e91b2e19ac39b52564c312",
+      "bytes": 3810627,
+      "classification": "editorial_or_documentary_composite",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/canvases/0edc274e356c-32-chads-provenance-canvases.pdf",
+          "original_metadata": {
+            "id": "sha256:0edc274e356caa1dcee0b2f3453f226bc333f80355e91b2e19ac39b52564c312",
+            "sha256": "0edc274e356caa1dcee0b2f3453f226bc333f80355e91b2e19ac39b52564c312",
+            "path": "canvases/0edc274e356c-32-chads-provenance-canvases.pdf",
+            "bytes": 3810627,
+            "title": "32-chads-provenance-canvases",
+            "category": "canvases",
+            "provenance_class": "editorial_or_documentary_composite",
+            "style": null,
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_b7f4be86199c8191bd5a3ca5764364b2",
+                "file_id": "file_000000004ce882a7a61a75c07b3b9d1e",
+                "library_path": "/32-chads-provenance-canvases.pdf",
+                "created_at": "2026-12-15T04:27:56.119978+00:00",
+                "modified_at": "2026-12-15T04:27:56.119978+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_b7f4be86199c8191bd5a3ca5764364b2&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "original_name": "32-chads-provenance-canvases.pdf"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        },
+        {
+          "archive": "chad-creative-assets.tar.gz",
+          "member": "Downloads/32-chads-provenance-canvases.pdf"
+        }
+      ]
+    },
+    {
+      "path": "creative/canvases/1339ea52ebbc-backfire-shorts-report.html",
+      "sha256": "1339ea52ebbc9c44c8239211a14839b9b246907b20a651b3242cb5bc8d936cc9",
+      "bytes": 614027,
+      "classification": "editorial_or_documentary_composite",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/canvases/1339ea52ebbc-backfire-shorts-report.html",
+          "original_metadata": {
+            "id": "sha256:1339ea52ebbc9c44c8239211a14839b9b246907b20a651b3242cb5bc8d936cc9",
+            "sha256": "1339ea52ebbc9c44c8239211a14839b9b246907b20a651b3242cb5bc8d936cc9",
+            "path": "canvases/1339ea52ebbc-backfire-shorts-report.html",
+            "bytes": 614027,
+            "title": "backfire-shorts-report",
+            "category": "canvases",
+            "provenance_class": "editorial_or_documentary_composite",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_584c518951b08191844090dca4b5039a",
+                "file_id": "file_0000000099e481fd8d103eaf6ade3b70",
+                "library_path": "/32-chads-on-a-wall-handoff.tar",
+                "created_at": "2026-12-15T04:26:01.400480+00:00",
+                "modified_at": "2026-12-15T04:26:01.400480+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_584c518951b08191844090dca4b5039a&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-on-a-wall-handoff.tar",
+                "member": "32-chads-on-a-wall-handoff/provenance/backfire-shorts-report.html",
+                "original_name": "32-chads-on-a-wall-handoff/provenance/backfire-shorts-report.html"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/canvases/26069caf5654-one-fairytale-in-32-parts.html",
+      "sha256": "26069caf5654a757cdd0433da584b811b6689453794f0989c9b83fea8ca7641b",
+      "bytes": 225146,
+      "classification": "editorial_or_documentary_composite",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/canvases/26069caf5654-one-fairytale-in-32-parts.html",
+          "original_metadata": {
+            "id": "sha256:26069caf5654a757cdd0433da584b811b6689453794f0989c9b83fea8ca7641b",
+            "sha256": "26069caf5654a757cdd0433da584b811b6689453794f0989c9b83fea8ca7641b",
+            "path": "canvases/26069caf5654-one-fairytale-in-32-parts.html",
+            "bytes": 225146,
+            "title": "one-fairytale-in-32-parts",
+            "category": "canvases",
+            "provenance_class": "editorial_or_documentary_composite",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_616d048295488191a82caed6aacd20d1",
+                "file_id": "file_00000000553c81fda7a22b1d09c3265e",
+                "library_path": "/one-fairytale-in-32-parts.html",
+                "created_at": "2026-12-15T05:14:02.466811+00:00",
+                "modified_at": "2026-12-15T05:14:02.466811+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_616d048295488191a82caed6aacd20d1&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "original_name": "one-fairytale-in-32-parts.html"
+              },
+              {
+                "type": "library",
+                "library_file_id": "libfile_b856dd62b2308191bacca18efa7fe500",
+                "file_id": "file_00000000eba882a7928dd7de71a93186",
+                "library_path": "/one-fairytale-publication-handoff.tar",
+                "created_at": "2026-12-15T05:16:30.433059+00:00",
+                "modified_at": "2026-12-15T05:16:30.433059+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_b856dd62b2308191bacca18efa7fe500&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "one-fairytale-publication-handoff.tar",
+                "member": "one-fairytale-publication-handoff/publish/docs/one-fairytale-in-32-parts.html",
+                "original_name": "one-fairytale-publication-handoff/publish/docs/one-fairytale-in-32-parts.html"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/canvases/35762332b4e7-index.html",
+      "sha256": "35762332b4e7a091331e22d85490481a82845875f67cdc8bc85cda7e909ea472",
+      "bytes": 4649,
+      "classification": "editorial_or_documentary_composite",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/canvases/35762332b4e7-index.html",
+          "original_metadata": {
+            "id": "sha256:35762332b4e7a091331e22d85490481a82845875f67cdc8bc85cda7e909ea472",
+            "sha256": "35762332b4e7a091331e22d85490481a82845875f67cdc8bc85cda7e909ea472",
+            "path": "canvases/35762332b4e7-index.html",
+            "bytes": 4649,
+            "title": "index",
+            "category": "canvases",
+            "provenance_class": "editorial_or_documentary_composite",
+            "style": null,
+            "sources": [
+              {
+                "type": "github",
+                "repository": "roadshowpractice/roadshowpractice.github.io",
+                "repo_path": "index.html",
+                "git_blob_sha": "025a28d014a0286ba0473259384bd458af785097",
+                "url": "https://github.com/roadshowpractice/roadshowpractice.github.io/blob/HEAD/index.html",
+                "created_at": null,
+                "original_name": "index.html"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/canvases/3c9bc7ffa96b-one-fairytale-in-32-parts.png",
+      "sha256": "3c9bc7ffa96bc3febb3a05739bbeea2a276fed7e74a91ca44f95cef637d62aad",
+      "bytes": 1530592,
+      "classification": "editorial_or_documentary_composite",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/canvases/3c9bc7ffa96b-one-fairytale-in-32-parts.png",
+          "original_metadata": {
+            "id": "sha256:3c9bc7ffa96bc3febb3a05739bbeea2a276fed7e74a91ca44f95cef637d62aad",
+            "sha256": "3c9bc7ffa96bc3febb3a05739bbeea2a276fed7e74a91ca44f95cef637d62aad",
+            "path": "canvases/3c9bc7ffa96b-one-fairytale-in-32-parts.png",
+            "bytes": 1530592,
+            "title": "one-fairytale-in-32-parts",
+            "category": "canvases",
+            "provenance_class": "editorial_or_documentary_composite",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_e028acb210a88191852fd85cdf59eaa6",
+                "file_id": "file_0000000068a882a791b1d2f915313dcf",
+                "library_path": "/one-fairytale-in-32-parts.png",
+                "created_at": "2026-12-15T05:09:36.377250+00:00",
+                "modified_at": "2026-12-15T05:09:36.377250+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_e028acb210a88191852fd85cdf59eaa6&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "original_name": "one-fairytale-in-32-parts.png"
+              },
+              {
+                "type": "library",
+                "library_file_id": "libfile_b856dd62b2308191bacca18efa7fe500",
+                "file_id": "file_00000000eba882a7928dd7de71a93186",
+                "library_path": "/one-fairytale-publication-handoff.tar",
+                "created_at": "2026-12-15T05:16:30.433059+00:00",
+                "modified_at": "2026-12-15T05:16:30.433059+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_b856dd62b2308191bacca18efa7fe500&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "one-fairytale-publication-handoff.tar",
+                "member": "one-fairytale-publication-handoff/social/one-fairytale-in-32-parts.png",
+                "original_name": "one-fairytale-publication-handoff/social/one-fairytale-in-32-parts.png"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null,
+            "dimensions_px": [
+              2160,
+              1460
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/canvases/41f3040577af-ldc-packing-proof.html",
+      "sha256": "41f3040577af5255b33322b0819313ed6b5c9a4b2f8f579053eaca1b7da7ddd6",
+      "bytes": 247979,
+      "classification": "editorial_or_documentary_composite",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/canvases/41f3040577af-ldc-packing-proof.html",
+          "original_metadata": {
+            "id": "sha256:41f3040577af5255b33322b0819313ed6b5c9a4b2f8f579053eaca1b7da7ddd6",
+            "sha256": "41f3040577af5255b33322b0819313ed6b5c9a4b2f8f579053eaca1b7da7ddd6",
+            "path": "canvases/41f3040577af-ldc-packing-proof.html",
+            "bytes": 247979,
+            "title": "ldc-packing-proof",
+            "category": "canvases",
+            "provenance_class": "editorial_or_documentary_composite",
+            "style": null,
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_731309d874b88191aa5d7480ea7184ad",
+                "file_id": "file_00000000d2b082a7977448907aa49163",
+                "library_path": "/ldc-packing-proof.html",
+                "created_at": "2026-12-15T00:02:04.477475+00:00",
+                "modified_at": "2026-12-15T00:02:04.477475+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_731309d874b88191aa5d7480ea7184ad&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "original_name": "ldc-packing-proof.html"
+              },
+              {
+                "type": "github",
+                "repository": "roadshowpractice/ldc",
+                "repo_path": "scripts/ldc-packing-proof.html",
+                "git_blob_sha": "391aeb3d84106feea1e43b9487ad8768eca734da",
+                "url": "https://github.com/roadshowpractice/ldc/blob/HEAD/scripts/ldc-packing-proof.html",
+                "created_at": null,
+                "original_name": "scripts/ldc-packing-proof.html"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/canvases/56494eb97034-ldc-basepoint.html",
+      "sha256": "56494eb97034ca0e9d48968ebe9d01ea5ff988ba780dabae750837e48962c385",
+      "bytes": 12249,
+      "classification": "editorial_or_documentary_composite",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/canvases/56494eb97034-ldc-basepoint.html",
+          "original_metadata": {
+            "id": "sha256:56494eb97034ca0e9d48968ebe9d01ea5ff988ba780dabae750837e48962c385",
+            "sha256": "56494eb97034ca0e9d48968ebe9d01ea5ff988ba780dabae750837e48962c385",
+            "path": "canvases/56494eb97034-ldc-basepoint.html",
+            "bytes": 12249,
+            "title": "ldc-basepoint",
+            "category": "canvases",
+            "provenance_class": "editorial_or_documentary_composite",
+            "style": "forensic-paper",
+            "sources": [
+              {
+                "type": "github",
+                "repository": "AntMerrill/backfire-tracking",
+                "repo_path": "docs/ldc-basepoint.html",
+                "git_blob_sha": "c2fde63743ac2f63c0b59f215ed207e77d428300",
+                "url": "https://github.com/AntMerrill/backfire-tracking/blob/HEAD/docs/ldc-basepoint.html",
+                "created_at": null,
+                "also_in_repository": "perl72/backfire-tracking (identical HEAD tree)",
+                "original_name": "docs/ldc-basepoint.html"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/canvases/5a2f5b1fcff1-rigid-grid.html",
+      "sha256": "5a2f5b1fcff12367921ea9ac9c7bbcc0478d5bc543487061a5bd7349d6dc4651",
+      "bytes": 33733,
+      "classification": "editorial_or_documentary_composite",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/canvases/5a2f5b1fcff1-rigid-grid.html",
+          "original_metadata": {
+            "id": "sha256:5a2f5b1fcff12367921ea9ac9c7bbcc0478d5bc543487061a5bd7349d6dc4651",
+            "sha256": "5a2f5b1fcff12367921ea9ac9c7bbcc0478d5bc543487061a5bd7349d6dc4651",
+            "path": "canvases/5a2f5b1fcff1-rigid-grid.html",
+            "bytes": 33733,
+            "title": "rigid-grid",
+            "category": "canvases",
+            "provenance_class": "editorial_or_documentary_composite",
+            "style": "forensic-paper",
+            "sources": [
+              {
+                "type": "github",
+                "repository": "AntMerrill/backfire-tracking",
+                "repo_path": "docs/rigid-grid.html",
+                "git_blob_sha": "2e60cc924c20aab62e6a034d42a675a6749115e0",
+                "url": "https://github.com/AntMerrill/backfire-tracking/blob/HEAD/docs/rigid-grid.html",
+                "created_at": null,
+                "also_in_repository": "perl72/backfire-tracking (identical HEAD tree)",
+                "original_name": "docs/rigid-grid.html"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/canvases/5e9f34ecfc93-one-fairytale-in-32-parts.pdf",
+      "sha256": "5e9f34ecfc934f6eaa370647350347dce681de84de2b92c3bf1d9574809439d8",
+      "bytes": 2420697,
+      "classification": "editorial_or_documentary_composite",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/canvases/5e9f34ecfc93-one-fairytale-in-32-parts.pdf",
+          "original_metadata": {
+            "id": "sha256:5e9f34ecfc934f6eaa370647350347dce681de84de2b92c3bf1d9574809439d8",
+            "sha256": "5e9f34ecfc934f6eaa370647350347dce681de84de2b92c3bf1d9574809439d8",
+            "path": "canvases/5e9f34ecfc93-one-fairytale-in-32-parts.pdf",
+            "bytes": 2420697,
+            "title": "one-fairytale-in-32-parts",
+            "category": "canvases",
+            "provenance_class": "editorial_or_documentary_composite",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_bcb510367118819189be6657fa71d4c2",
+                "file_id": "file_000000002ab482a7bbfb8326769b091c",
+                "library_path": "/one-fairytale-in-32-parts.pdf",
+                "created_at": "2026-12-15T05:09:38.848440+00:00",
+                "modified_at": "2026-12-15T05:09:38.848440+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_bcb510367118819189be6657fa71d4c2&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "original_name": "one-fairytale-in-32-parts.pdf"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/canvases/61a0bdfd39d1-turns-by-voice.html",
+      "sha256": "61a0bdfd39d1905a68a635d297e1e479ad3825c1a63c3a872e627e16d393e176",
+      "bytes": 63967,
+      "classification": "editorial_or_documentary_composite",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/canvases/61a0bdfd39d1-turns-by-voice.html",
+          "original_metadata": {
+            "id": "sha256:61a0bdfd39d1905a68a635d297e1e479ad3825c1a63c3a872e627e16d393e176",
+            "sha256": "61a0bdfd39d1905a68a635d297e1e479ad3825c1a63c3a872e627e16d393e176",
+            "path": "canvases/61a0bdfd39d1-turns-by-voice.html",
+            "bytes": 63967,
+            "title": "turns-by-voice",
+            "category": "canvases",
+            "provenance_class": "editorial_or_documentary_composite",
+            "style": null,
+            "sources": [
+              {
+                "type": "github",
+                "repository": "roadshowpractice/roadshowpractice.github.io",
+                "repo_path": "turns-by-voice.html",
+                "git_blob_sha": "0bd3c50eb9ad7a27c74796d88925d7e873c02dc1",
+                "url": "https://github.com/roadshowpractice/roadshowpractice.github.io/blob/HEAD/turns-by-voice.html",
+                "created_at": null,
+                "original_name": "turns-by-voice.html"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/canvases/74cdcaeaa26f-one-fairytale-in-32-parts.pdf",
+      "sha256": "74cdcaeaa26f1bdf388110efc0c8e749903ad817e38dcfcfaf74ff0b245cc3a3",
+      "bytes": 2395728,
+      "classification": "editorial_or_documentary_composite",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/canvases/74cdcaeaa26f-one-fairytale-in-32-parts.pdf",
+          "original_metadata": {
+            "id": "sha256:74cdcaeaa26f1bdf388110efc0c8e749903ad817e38dcfcfaf74ff0b245cc3a3",
+            "sha256": "74cdcaeaa26f1bdf388110efc0c8e749903ad817e38dcfcfaf74ff0b245cc3a3",
+            "path": "canvases/74cdcaeaa26f-one-fairytale-in-32-parts.pdf",
+            "bytes": 2395728,
+            "title": "one-fairytale-in-32-parts",
+            "category": "canvases",
+            "provenance_class": "editorial_or_documentary_composite",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_b856dd62b2308191bacca18efa7fe500",
+                "file_id": "file_00000000eba882a7928dd7de71a93186",
+                "library_path": "/one-fairytale-publication-handoff.tar",
+                "created_at": "2026-12-15T05:16:30.433059+00:00",
+                "modified_at": "2026-12-15T05:16:30.433059+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_b856dd62b2308191bacca18efa7fe500&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "one-fairytale-publication-handoff.tar",
+                "member": "one-fairytale-publication-handoff/review/one-fairytale-in-32-parts.pdf",
+                "original_name": "one-fairytale-publication-handoff/review/one-fairytale-in-32-parts.pdf"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/canvases/9574c609c1db-ldc-from-the-first-post.html",
+      "sha256": "9574c609c1dbd987fe0dcf3a5e38218ab9179a6c7a844a0e8b4257b855575605",
+      "bytes": 16996,
+      "classification": "editorial_or_documentary_composite",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/canvases/9574c609c1db-ldc-from-the-first-post.html",
+          "original_metadata": {
+            "id": "sha256:9574c609c1dbd987fe0dcf3a5e38218ab9179a6c7a844a0e8b4257b855575605",
+            "sha256": "9574c609c1dbd987fe0dcf3a5e38218ab9179a6c7a844a0e8b4257b855575605",
+            "path": "canvases/9574c609c1db-ldc-from-the-first-post.html",
+            "bytes": 16996,
+            "title": "ldc-from-the-first-post",
+            "category": "canvases",
+            "provenance_class": "editorial_or_documentary_composite",
+            "style": null,
+            "sources": [
+              {
+                "type": "github",
+                "repository": "AntMerrill/backfire-tracking",
+                "repo_path": "docs/ldc-from-the-first-post.html",
+                "git_blob_sha": "dc9f9013f4c78fc8a73040bb21ead65699472615",
+                "url": "https://github.com/AntMerrill/backfire-tracking/blob/HEAD/docs/ldc-from-the-first-post.html",
+                "created_at": null,
+                "also_in_repository": "perl72/backfire-tracking (identical HEAD tree)",
+                "original_name": "docs/ldc-from-the-first-post.html"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/canvases/967c2347a6bb-ldc-longs-19.html",
+      "sha256": "967c2347a6bb6a83dca953d409e53440b5cd9922dc2c64e09b20dddd64aa2da6",
+      "bytes": 5255,
+      "classification": "editorial_or_documentary_composite",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/canvases/967c2347a6bb-ldc-longs-19.html",
+          "original_metadata": {
+            "id": "sha256:967c2347a6bb6a83dca953d409e53440b5cd9922dc2c64e09b20dddd64aa2da6",
+            "sha256": "967c2347a6bb6a83dca953d409e53440b5cd9922dc2c64e09b20dddd64aa2da6",
+            "path": "canvases/967c2347a6bb-ldc-longs-19.html",
+            "bytes": 5255,
+            "title": "ldc-longs-19",
+            "category": "canvases",
+            "provenance_class": "editorial_or_documentary_composite",
+            "style": null,
+            "sources": [
+              {
+                "type": "github",
+                "repository": "roadshowpractice/roadshowpractice.github.io",
+                "repo_path": "ldc-longs-19.html",
+                "git_blob_sha": "e4f5eebc2287da274439ef1626f4a1e260bd71d7",
+                "url": "https://github.com/roadshowpractice/roadshowpractice.github.io/blob/HEAD/ldc-longs-19.html",
+                "created_at": null,
+                "original_name": "ldc-longs-19.html"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/canvases/9b477c90f0f4-ldc-longs-19-canvas.png",
+      "sha256": "9b477c90f0f495a59e53b2a4f9253af39d312c85fa96033075046d69042ad66c",
+      "bytes": 3626152,
+      "classification": "editorial_or_documentary_composite",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/canvases/9b477c90f0f4-ldc-longs-19-canvas.png",
+          "original_metadata": {
+            "id": "sha256:9b477c90f0f495a59e53b2a4f9253af39d312c85fa96033075046d69042ad66c",
+            "sha256": "9b477c90f0f495a59e53b2a4f9253af39d312c85fa96033075046d69042ad66c",
+            "path": "canvases/9b477c90f0f4-ldc-longs-19-canvas.png",
+            "bytes": 3626152,
+            "title": "ldc-longs-19-canvas",
+            "category": "canvases",
+            "provenance_class": "editorial_or_documentary_composite",
+            "style": null,
+            "sources": [
+              {
+                "type": "github",
+                "repository": "roadshowpractice/roadshowpractice.github.io",
+                "repo_path": "img/ldc-longs-19-canvas.png",
+                "git_blob_sha": "5da94d9f5aeed3747b4d567834e70e09f126ae50",
+                "url": "https://github.com/roadshowpractice/roadshowpractice.github.io/blob/HEAD/img/ldc-longs-19-canvas.png",
+                "created_at": null,
+                "original_name": "img/ldc-longs-19-canvas.png"
+              },
+              {
+                "type": "github",
+                "repository": "roadshowpractice/bot-tracker",
+                "repo_path": "test-space/ldc-longs-19/horizontal-19-canvas.png",
+                "git_blob_sha": "5da94d9f5aeed3747b4d567834e70e09f126ae50",
+                "url": "https://github.com/roadshowpractice/bot-tracker/blob/HEAD/test-space/ldc-longs-19/horizontal-19-canvas.png",
+                "created_at": null,
+                "original_name": "test-space/ldc-longs-19/horizontal-19-canvas.png"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null,
+            "dimensions_px": [
+              1600,
+              1305
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/canvases/9d97bc36dc62-index.html",
+      "sha256": "9d97bc36dc62cbbfdec836e043c2ef9292018a3616be2f6228a053d21f4a5d1c",
+      "bytes": 136534,
+      "classification": "editorial_or_documentary_composite",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/canvases/9d97bc36dc62-index.html",
+          "original_metadata": {
+            "id": "sha256:9d97bc36dc62cbbfdec836e043c2ef9292018a3616be2f6228a053d21f4a5d1c",
+            "sha256": "9d97bc36dc62cbbfdec836e043c2ef9292018a3616be2f6228a053d21f4a5d1c",
+            "path": "canvases/9d97bc36dc62-index.html",
+            "bytes": 136534,
+            "title": "index",
+            "category": "canvases",
+            "provenance_class": "editorial_or_documentary_composite",
+            "style": null,
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_2ab43e37b74881919e8e97abb8c8eefb",
+                "file_id": "file_00000000a52882a7a6a424f0b199b1c1",
+                "library_path": "/ldc-midpoint-stills.zip",
+                "created_at": "2026-12-15T22:50:07.389610+00:00",
+                "modified_at": "2026-12-15T22:50:29.031113+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_2ab43e37b74881919e8e97abb8c8eefb&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "ldc-midpoint-stills.zip",
+                "member": "index.html",
+                "original_name": "index.html"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/canvases/b2166ab2b21f-ldc-timeline.html",
+      "sha256": "b2166ab2b21f0522c6bc670ed1bc2f81b9ecfbb3fff1c2ff62880072b4df208d",
+      "bytes": 26798,
+      "classification": "editorial_or_documentary_composite",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/canvases/b2166ab2b21f-ldc-timeline.html",
+          "original_metadata": {
+            "id": "sha256:b2166ab2b21f0522c6bc670ed1bc2f81b9ecfbb3fff1c2ff62880072b4df208d",
+            "sha256": "b2166ab2b21f0522c6bc670ed1bc2f81b9ecfbb3fff1c2ff62880072b4df208d",
+            "path": "canvases/b2166ab2b21f-ldc-timeline.html",
+            "bytes": 26798,
+            "title": "ldc-timeline",
+            "category": "canvases",
+            "provenance_class": "editorial_or_documentary_composite",
+            "style": null,
+            "sources": [
+              {
+                "type": "github",
+                "repository": "roadshowpractice/roadshowpractice.github.io",
+                "repo_path": "ldc-timeline.html",
+                "git_blob_sha": "93be19f19fc3d3b169063052b70dbea9eeabf9ba",
+                "url": "https://github.com/roadshowpractice/roadshowpractice.github.io/blob/HEAD/ldc-timeline.html",
+                "created_at": null,
+                "original_name": "ldc-timeline.html"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/canvases/b54de3bf04ac-ldc-midpoint-gallery.html",
+      "sha256": "b54de3bf04ac0a3fcfaea6704b188dfbbaed69eba0c20ef2cb9ad529b18df140",
+      "bytes": 10344847,
+      "classification": "editorial_or_documentary_composite",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/canvases/b54de3bf04ac-ldc-midpoint-gallery.html",
+          "original_metadata": {
+            "id": "sha256:b54de3bf04ac0a3fcfaea6704b188dfbbaed69eba0c20ef2cb9ad529b18df140",
+            "sha256": "b54de3bf04ac0a3fcfaea6704b188dfbbaed69eba0c20ef2cb9ad529b18df140",
+            "path": "canvases/b54de3bf04ac-ldc-midpoint-gallery.html",
+            "bytes": 10344847,
+            "title": "ldc-midpoint-gallery",
+            "category": "canvases",
+            "provenance_class": "editorial_or_documentary_composite",
+            "style": null,
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_860d7bdab3ac8191a6f6b030d718f622",
+                "file_id": "file_0000000050d882a7ac51d358da807c5d",
+                "library_path": "/ldc-midpoint-gallery.html",
+                "created_at": "2026-12-15T22:50:06.803261+00:00",
+                "modified_at": "2026-12-15T22:50:25.137693+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_860d7bdab3ac8191a6f6b030d718f622&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "original_name": "ldc-midpoint-gallery.html"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/canvases/c85899e16377-which-clone-card.png",
+      "sha256": "c85899e1637791b47ca9b4554a61a085db24ee959f42106a1e8d32cda9ee2f7c",
+      "bytes": 973133,
+      "classification": "editorial_or_documentary_composite",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/canvases/c85899e16377-which-clone-card.png",
+          "original_metadata": {
+            "id": "sha256:c85899e1637791b47ca9b4554a61a085db24ee959f42106a1e8d32cda9ee2f7c",
+            "sha256": "c85899e1637791b47ca9b4554a61a085db24ee959f42106a1e8d32cda9ee2f7c",
+            "path": "canvases/c85899e16377-which-clone-card.png",
+            "bytes": 973133,
+            "title": "which-clone-card",
+            "category": "canvases",
+            "provenance_class": "editorial_or_documentary_composite",
+            "style": null,
+            "sources": [
+              {
+                "type": "github",
+                "repository": "roadshowpractice/roadshowpractice.github.io",
+                "repo_path": "img/which-clone-card.png",
+                "git_blob_sha": "67020dec91d1519ec125b10445c6fd3083695c1d",
+                "url": "https://github.com/roadshowpractice/roadshowpractice.github.io/blob/HEAD/img/which-clone-card.png",
+                "created_at": null,
+                "original_name": "img/which-clone-card.png"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null,
+            "dimensions_px": [
+              1280,
+              720
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/canvases/f64fad6ab06d-ldc-day-count.html",
+      "sha256": "f64fad6ab06db8809bc017aa831f4c1773012502eed8792da740bb953f02245e",
+      "bytes": 14846,
+      "classification": "editorial_or_documentary_composite",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/canvases/f64fad6ab06d-ldc-day-count.html",
+          "original_metadata": {
+            "id": "sha256:f64fad6ab06db8809bc017aa831f4c1773012502eed8792da740bb953f02245e",
+            "sha256": "f64fad6ab06db8809bc017aa831f4c1773012502eed8792da740bb953f02245e",
+            "path": "canvases/f64fad6ab06d-ldc-day-count.html",
+            "bytes": 14846,
+            "title": "ldc-day-count",
+            "category": "canvases",
+            "provenance_class": "editorial_or_documentary_composite",
+            "style": null,
+            "sources": [
+              {
+                "type": "github",
+                "repository": "roadshowpractice/roadshowpractice.github.io",
+                "repo_path": "ldc-day-count.html",
+                "git_blob_sha": "5085ba74a515b1a130abd5e26aa5da73034e7357",
+                "url": "https://github.com/roadshowpractice/roadshowpractice.github.io/blob/HEAD/ldc-day-count.html",
+                "created_at": null,
+                "original_name": "ldc-day-count.html"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/cards/illustration/0455e3f84029-one-fairytale-in-32-parts.png",
+      "sha256": "0455e3f84029a84287930ddb85ea5e96180beec47585f906e108e5ac66ff10bb",
+      "bytes": 1154436,
+      "classification": "generated_or_editorial_illustration",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/cards/illustration/0455e3f84029-one-fairytale-in-32-parts.png",
+          "original_metadata": {
+            "id": "sha256:0455e3f84029a84287930ddb85ea5e96180beec47585f906e108e5ac66ff10bb",
+            "sha256": "0455e3f84029a84287930ddb85ea5e96180beec47585f906e108e5ac66ff10bb",
+            "path": "cards/illustration/0455e3f84029-one-fairytale-in-32-parts.png",
+            "bytes": 1154436,
+            "title": "one-fairytale-in-32-parts",
+            "category": "cards/illustration",
+            "provenance_class": "generated_or_editorial_illustration",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_370a4a9839f08191ac404202c31232fd",
+                "file_id": "file_00000000ea9481fd8a430b1f35c9b326",
+                "library_path": "/perl72-dec14-cards.tar",
+                "created_at": "2026-12-15T06:25:12.978090+00:00",
+                "modified_at": "2026-12-15T06:25:12.978090+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_370a4a9839f08191ac404202c31232fd&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "perl72-dec14-cards.tar",
+                "member": "perl72-dec14-cards/cards/one-fairytale-in-32-parts.png",
+                "original_name": "perl72-dec14-cards/cards/one-fairytale-in-32-parts.png"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null,
+            "dimensions_px": [
+              1280,
+              720
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/cards/illustration/26c42e2f177a-a-flock-of-chads-new-wave-gulls.png",
+      "sha256": "26c42e2f177a91b7fabf054a9b587bca1fbcdeebf80c1745ef064b5f141736f9",
+      "bytes": 2974740,
+      "classification": "generated_or_editorial_illustration",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/cards/illustration/26c42e2f177a-a-flock-of-chads-new-wave-gulls.png",
+          "original_metadata": {
+            "id": "sha256:26c42e2f177a91b7fabf054a9b587bca1fbcdeebf80c1745ef064b5f141736f9",
+            "sha256": "26c42e2f177a91b7fabf054a9b587bca1fbcdeebf80c1745ef064b5f141736f9",
+            "path": "cards/illustration/26c42e2f177a-a-flock-of-chads-new-wave-gulls.png",
+            "bytes": 2974740,
+            "title": "A Flock of Chads: New Wave Gulls",
+            "category": "cards/illustration",
+            "provenance_class": "generated_or_editorial_illustration",
+            "style": "new-wave-predecessor",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_781745c6c27c8191b99ac567884b76c4",
+                "file_id": "file_000000004bd882a7bd78f352e13f5309",
+                "library_path": "/A Flock of Chads: New Wave Gulls.png",
+                "created_at": "2026-12-14T04:26:18.358088+00:00",
+                "modified_at": "2026-12-14T04:26:18.358088+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_781745c6c27c8191b99ac567884b76c4&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "original_name": "A Flock of Chads: New Wave Gulls.png"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null,
+            "dimensions_px": [
+              1672,
+              941
+            ],
+            "recovered_user_request": "okay...can you look at our holdings and make \"A flock of Chads\" to look like a \"flock of seagulls\"?"
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/cards/illustration/3cfe90192861-crimson-chrome-seagull-poster-1-.png",
+      "sha256": "3cfe9019286150f5b55564682133d150e5b1d64e888dcfa87be6de11d06d6d13",
+      "bytes": 3499213,
+      "classification": "generated_or_editorial_illustration",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/cards/illustration/3cfe90192861-crimson-chrome-seagull-poster-1-.png",
+          "original_metadata": {
+            "id": "sha256:3cfe9019286150f5b55564682133d150e5b1d64e888dcfa87be6de11d06d6d13",
+            "sha256": "3cfe9019286150f5b55564682133d150e5b1d64e888dcfa87be6de11d06d6d13",
+            "path": "cards/illustration/3cfe90192861-crimson-chrome-seagull-poster-1-.png",
+            "bytes": 3499213,
+            "title": "Crimson chrome seagull poster(1)",
+            "category": "cards/illustration",
+            "provenance_class": "generated_or_editorial_illustration",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_2e733de95d988191ab1e763fe0beab40",
+                "file_id": "file_00000000f89882a7a92821255cb2d9cc",
+                "library_path": "/Crimson chrome seagull poster(1).png",
+                "created_at": "2026-12-14T04:44:08.847375+00:00",
+                "modified_at": "2026-12-14T04:44:08.847375+00:00",
+                "model_generated_metadata": false,
+                "url": "https://chatgpt.com/library?file_id=libfile_2e733de95d988191ab1e763fe0beab40&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "original_name": "Crimson chrome seagull poster(1).png"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null,
+            "dimensions_px": [
+              1672,
+              941
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/cards/illustration/44b70630e603-crimson-chrome-seagull-poster.png",
+      "sha256": "44b70630e603a3ecd36ab4e0775036d9de8454ab7f0ce1ce6b5673aef9f2c741",
+      "bytes": 2576528,
+      "classification": "generated_or_editorial_illustration",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/cards/illustration/44b70630e603-crimson-chrome-seagull-poster.png",
+          "original_metadata": {
+            "id": "sha256:44b70630e603a3ecd36ab4e0775036d9de8454ab7f0ce1ce6b5673aef9f2c741",
+            "sha256": "44b70630e603a3ecd36ab4e0775036d9de8454ab7f0ce1ce6b5673aef9f2c741",
+            "path": "cards/illustration/44b70630e603-crimson-chrome-seagull-poster.png",
+            "bytes": 2576528,
+            "title": "Crimson chrome seagull poster",
+            "category": "cards/illustration",
+            "provenance_class": "generated_or_editorial_illustration",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_606aae3b7b588191a197b7d64b28fad3",
+                "file_id": "file_00000000957082a7a6522a7e8299da70",
+                "library_path": "/Crimson chrome seagull poster.png",
+                "created_at": "2026-12-14T04:37:44.380657+00:00",
+                "modified_at": "2026-12-14T04:37:44.380657+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_606aae3b7b588191a197b7d64b28fad3&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "original_name": "Crimson chrome seagull poster.png"
+              },
+              {
+                "type": "library",
+                "library_file_id": "libfile_584c518951b08191844090dca4b5039a",
+                "file_id": "file_0000000099e481fd8d103eaf6ade3b70",
+                "library_path": "/32-chads-on-a-wall-handoff.tar",
+                "created_at": "2026-12-15T04:26:01.400480+00:00",
+                "modified_at": "2026-12-15T04:26:01.400480+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_584c518951b08191844090dca4b5039a&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-on-a-wall-handoff.tar",
+                "member": "32-chads-on-a-wall-handoff/references/crimson-chrome-seagull-poster.png",
+                "original_name": "32-chads-on-a-wall-handoff/references/crimson-chrome-seagull-poster.png"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null,
+            "dimensions_px": [
+              1672,
+              941
+            ]
+          }
+        },
+        {
+          "archive": "chad-creative-assets.tar.gz",
+          "member": "Downloads/Crimson chrome seagull poster.png"
+        },
+        {
+          "archive": "chad-creative-assets.tar.gz",
+          "member": "Pictures/Crimson chrome seagull poster.png"
+        }
+      ]
+    },
+    {
+      "path": "creative/cards/illustration/65a91e74b89b-one-reel-two-words.png",
+      "sha256": "65a91e74b89bc7e60175db75c92b8aff6733e916597ea8d87cf1021aacff37b5",
+      "bytes": 1768014,
+      "classification": "generated_or_editorial_illustration",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/cards/illustration/65a91e74b89b-one-reel-two-words.png",
+          "original_metadata": {
+            "id": "sha256:65a91e74b89bc7e60175db75c92b8aff6733e916597ea8d87cf1021aacff37b5",
+            "sha256": "65a91e74b89bc7e60175db75c92b8aff6733e916597ea8d87cf1021aacff37b5",
+            "path": "cards/illustration/65a91e74b89b-one-reel-two-words.png",
+            "bytes": 1768014,
+            "title": "One reel, two words",
+            "category": "cards/illustration",
+            "provenance_class": "generated_or_editorial_illustration",
+            "style": null,
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_ab5f44710a948191afc8514defe7f680",
+                "file_id": "file_0000000037f882a79f26ab336a0d9f79",
+                "library_path": "/One reel, two words.png",
+                "created_at": "2026-12-14T04:23:19.031654+00:00",
+                "modified_at": "2026-12-14T04:23:19.031654+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_ab5f44710a948191afc8514defe7f680&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "original_name": "One reel, two words.png"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null,
+            "dimensions_px": [
+              1672,
+              941
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/cards/illustration/6731a825d74d-a-flock-of-chads-archive-stats.png",
+      "sha256": "6731a825d74da199e01e8f5ebf310d6bae077f5d334800349d67de6bf6e80e54",
+      "bytes": 2627625,
+      "classification": "generated_or_editorial_illustration",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/cards/illustration/6731a825d74d-a-flock-of-chads-archive-stats.png",
+          "original_metadata": {
+            "id": "sha256:6731a825d74da199e01e8f5ebf310d6bae077f5d334800349d67de6bf6e80e54",
+            "sha256": "6731a825d74da199e01e8f5ebf310d6bae077f5d334800349d67de6bf6e80e54",
+            "path": "cards/illustration/6731a825d74d-a-flock-of-chads-archive-stats.png",
+            "bytes": 2627625,
+            "title": "A Flock of Chads: Archive Stats",
+            "category": "cards/illustration",
+            "provenance_class": "generated_or_editorial_illustration",
+            "style": "new-wave-predecessor",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_b2a69b4d4be08191a98fc384ce59409f",
+                "file_id": "file_00000000687082a79b39de9cd441cb98",
+                "library_path": "/A Flock of Chads: Archive Stats.png",
+                "created_at": "2026-12-14T04:29:42.736138+00:00",
+                "modified_at": "2026-12-14T04:29:42.736138+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_b2a69b4d4be08191a98fc384ce59409f&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "original_name": "A Flock of Chads: Archive Stats.png"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null,
+            "dimensions_px": [
+              1672,
+              941
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/cards/illustration/7a7f411bf6b9-ldc-archive.png",
+      "sha256": "7a7f411bf6b9fce4b5cbb96eda76e9b877f6d5f1662678365b575c96872bd1fd",
+      "bytes": 1170409,
+      "classification": "generated_or_editorial_illustration",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/cards/illustration/7a7f411bf6b9-ldc-archive.png",
+          "original_metadata": {
+            "id": "sha256:7a7f411bf6b9fce4b5cbb96eda76e9b877f6d5f1662678365b575c96872bd1fd",
+            "sha256": "7a7f411bf6b9fce4b5cbb96eda76e9b877f6d5f1662678365b575c96872bd1fd",
+            "path": "cards/illustration/7a7f411bf6b9-ldc-archive.png",
+            "bytes": 1170409,
+            "title": "ldc-archive",
+            "category": "cards/illustration",
+            "provenance_class": "generated_or_editorial_illustration",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_370a4a9839f08191ac404202c31232fd",
+                "file_id": "file_00000000ea9481fd8a430b1f35c9b326",
+                "library_path": "/perl72-dec14-cards.tar",
+                "created_at": "2026-12-15T06:25:12.978090+00:00",
+                "modified_at": "2026-12-15T06:25:12.978090+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_370a4a9839f08191ac404202c31232fd&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "perl72-dec14-cards.tar",
+                "member": "perl72-dec14-cards/cards/ldc-archive.png",
+                "original_name": "perl72-dec14-cards/cards/ldc-archive.png"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null,
+            "dimensions_px": [
+              1280,
+              720
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/cards/illustration/963022b5f76b-caviezel-vault.png",
+      "sha256": "963022b5f76b158578b00af374c00dfb8aa74291bc1bc2ec98b9509e5ddca9d9",
+      "bytes": 1184735,
+      "classification": "generated_or_editorial_illustration",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/cards/illustration/963022b5f76b-caviezel-vault.png",
+          "original_metadata": {
+            "id": "sha256:963022b5f76b158578b00af374c00dfb8aa74291bc1bc2ec98b9509e5ddca9d9",
+            "sha256": "963022b5f76b158578b00af374c00dfb8aa74291bc1bc2ec98b9509e5ddca9d9",
+            "path": "cards/illustration/963022b5f76b-caviezel-vault.png",
+            "bytes": 1184735,
+            "title": "caviezel-vault",
+            "category": "cards/illustration",
+            "provenance_class": "generated_or_editorial_illustration",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_370a4a9839f08191ac404202c31232fd",
+                "file_id": "file_00000000ea9481fd8a430b1f35c9b326",
+                "library_path": "/perl72-dec14-cards.tar",
+                "created_at": "2026-12-15T06:25:12.978090+00:00",
+                "modified_at": "2026-12-15T06:25:12.978090+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_370a4a9839f08191ac404202c31232fd&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "perl72-dec14-cards.tar",
+                "member": "perl72-dec14-cards/cards/caviezel-vault.png",
+                "original_name": "perl72-dec14-cards/cards/caviezel-vault.png"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null,
+            "dimensions_px": [
+              1280,
+              720
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/cards/illustration/980e43598bb0-scarlet-seagull-band-promo.png",
+      "sha256": "980e43598bb00ae67ced08567eedf35c723683f1d21ad2f2fceccb1d9701361d",
+      "bytes": 2646896,
+      "classification": "generated_or_editorial_illustration",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/cards/illustration/980e43598bb0-scarlet-seagull-band-promo.png",
+          "original_metadata": {
+            "id": "sha256:980e43598bb00ae67ced08567eedf35c723683f1d21ad2f2fceccb1d9701361d",
+            "sha256": "980e43598bb00ae67ced08567eedf35c723683f1d21ad2f2fceccb1d9701361d",
+            "path": "cards/illustration/980e43598bb0-scarlet-seagull-band-promo.png",
+            "bytes": 2646896,
+            "title": "Scarlet seagull band promo",
+            "category": "cards/illustration",
+            "provenance_class": "generated_or_editorial_illustration",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_5b0d37e2c4ac8191aac3e7dc1fc663e3",
+                "file_id": "file_00000000e17c82a792af8aa37f9064f2",
+                "library_path": "/Scarlet seagull band promo.png",
+                "created_at": "2026-12-14T04:32:41.316343+00:00",
+                "modified_at": "2026-12-14T04:32:41.316343+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_5b0d37e2c4ac8191aac3e7dc1fc663e3&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "original_name": "Scarlet seagull band promo.png"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null,
+            "dimensions_px": [
+              1672,
+              941
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/cards/illustration/9fded21a8cbe-crimson-github-archive-announcement.png",
+      "sha256": "9fded21a8cbee60a3dd84e182aa7417d4557e961d0360cfa842855e0cd620265",
+      "bytes": 1451878,
+      "classification": "generated_or_editorial_illustration",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/cards/illustration/9fded21a8cbe-crimson-github-archive-announcement.png",
+          "original_metadata": {
+            "id": "sha256:9fded21a8cbee60a3dd84e182aa7417d4557e961d0360cfa842855e0cd620265",
+            "sha256": "9fded21a8cbee60a3dd84e182aa7417d4557e961d0360cfa842855e0cd620265",
+            "path": "cards/illustration/9fded21a8cbe-crimson-github-archive-announcement.png",
+            "bytes": 1451878,
+            "title": "Crimson GitHub archive announcement",
+            "category": "cards/illustration",
+            "provenance_class": "generated_or_editorial_illustration",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_c8d6a1577b248191b5b9f40185f3e781",
+                "file_id": "file_000000007ce482a7b905829a87f32994",
+                "library_path": "/Crimson GitHub archive announcement.png",
+                "created_at": "2026-12-14T23:35:22.920682+00:00",
+                "modified_at": "2026-12-14T23:35:22.920682+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_c8d6a1577b248191b5b9f40185f3e781&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "original_name": "Crimson GitHub archive announcement.png"
+              },
+              {
+                "type": "github",
+                "repository": "roadshowpractice/ldc",
+                "repo_path": "assets/crimson-github-archive-announcement.png",
+                "git_blob_sha": "e7c9b7188aa3635fb4791fedfd192cb46b2e45df",
+                "url": "https://github.com/roadshowpractice/ldc/blob/HEAD/assets/crimson-github-archive-announcement.png",
+                "created_at": null,
+                "original_name": "assets/crimson-github-archive-announcement.png"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null,
+            "dimensions_px": [
+              1536,
+              1024
+            ]
+          }
+        },
+        {
+          "archive": "chad-creative-assets.tar.gz",
+          "member": "Downloads/Crimson GitHub archive announcement.png"
+        }
+      ]
+    },
+    {
+      "path": "creative/cards/illustration/FLOCK-WITH-GROK-SLAM-DUNK.png",
+      "sha256": "0703ca1f6d828dd3145e817bb603f3b72cf67799c0796ee2d12bd9d7b4156443",
+      "bytes": 2252241,
+      "classification": "editorial_artwork_or_composite",
+      "sources": [
+        {
+          "archive": "chad-creative-assets.tar.gz",
+          "member": "Pictures/FLOCK-WITH-GROK-SLAM-DUNK.png"
+        }
+      ]
+    },
+    {
+      "path": "creative/cards/illustration/LDC-CRIMSON-ARCHIVE.png",
+      "sha256": "c02e30010d570a82d15eab56bb34a915a5dbc5d12fdb982ff4195f914f4ab8ad",
+      "bytes": 880660,
+      "classification": "editorial_artwork_or_composite",
+      "sources": [
+        {
+          "archive": "chad-creative-assets.tar.gz",
+          "member": "Pictures/LDC-CRIMSON-ARCHIVE.png"
+        }
+      ]
+    },
+    {
+      "path": "creative/cards/illustration/THE-FLOCK-SPREADS-TO-YOUTUBE-DATA.png",
+      "sha256": "5dc7e982b0852dd64c4205883684d95580d56ccb9e27c652301c20db6caefe31",
+      "bytes": 2387759,
+      "classification": "editorial_artwork_or_composite",
+      "sources": [
+        {
+          "archive": "chad-creative-assets.tar.gz",
+          "member": "Pictures/THE-FLOCK-SPREADS-TO-YOUTUBE-DATA.png"
+        }
+      ]
+    },
+    {
+      "path": "creative/cards/illustration/The flock spreads to YouTube (1).png",
+      "sha256": "11de35e77827e2584392b90d80cba2f7970d8c217f6b425534bd03f370118c6b",
+      "bytes": 2641890,
+      "classification": "editorial_artwork_or_composite",
+      "sources": [
+        {
+          "archive": "chad-creative-assets.tar.gz",
+          "member": "Downloads/The flock spreads to YouTube (1).png"
+        },
+        {
+          "archive": "chad-creative-assets.tar.gz",
+          "member": "Downloads/The flock spreads to YouTube.png"
+        }
+      ]
+    },
+    {
+      "path": "creative/cards/illustration/a0e77f413d2b-big-number-2.png",
+      "sha256": "a0e77f413d2b7e993f561a89ae32ccadd103ae82bef97fba89146883fd435696",
+      "bytes": 1266397,
+      "classification": "generated_or_editorial_illustration",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/cards/illustration/a0e77f413d2b-big-number-2.png",
+          "original_metadata": {
+            "id": "sha256:a0e77f413d2b7e993f561a89ae32ccadd103ae82bef97fba89146883fd435696",
+            "sha256": "a0e77f413d2b7e993f561a89ae32ccadd103ae82bef97fba89146883fd435696",
+            "path": "cards/illustration/a0e77f413d2b-big-number-2.png",
+            "bytes": 1266397,
+            "title": "Big Number #2",
+            "category": "cards/illustration",
+            "provenance_class": "generated_or_editorial_illustration",
+            "style": null,
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_e7c759898f388191a1ec3ceb3a81de71",
+                "file_id": "file_0000000088a482a79bb60288c67b5690",
+                "library_path": "/Big Number #2.png",
+                "created_at": "2026-12-14T04:23:19.638820+00:00",
+                "modified_at": "2026-12-14T04:23:19.638820+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_e7c759898f388191a1ec3ceb3a81de71&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "original_name": "Big Number #2.png"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null,
+            "dimensions_px": [
+              1672,
+              941
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/cards/illustration/cd852ba8e582-chrome-seagull-band-cover.png",
+      "sha256": "cd852ba8e5827a4588c206f03f041b6db1d6b648aa460ac8b3a924efa8445d43",
+      "bytes": 2589409,
+      "classification": "generated_or_editorial_illustration",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/cards/illustration/cd852ba8e582-chrome-seagull-band-cover.png",
+          "original_metadata": {
+            "id": "sha256:cd852ba8e5827a4588c206f03f041b6db1d6b648aa460ac8b3a924efa8445d43",
+            "sha256": "cd852ba8e5827a4588c206f03f041b6db1d6b648aa460ac8b3a924efa8445d43",
+            "path": "cards/illustration/cd852ba8e582-chrome-seagull-band-cover.png",
+            "bytes": 2589409,
+            "title": "Chrome seagull band cover",
+            "category": "cards/illustration",
+            "provenance_class": "generated_or_editorial_illustration",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_58f72eee5d108191b798a23ec55702e0",
+                "file_id": "file_00000000f5e082a79c9c35bf05a38c05",
+                "library_path": "/Chrome seagull band cover.png",
+                "created_at": "2026-12-14T04:35:44.175942+00:00",
+                "modified_at": "2026-12-14T04:35:44.175942+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_58f72eee5d108191b798a23ec55702e0&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "original_name": "Chrome seagull band cover.png"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null,
+            "dimensions_px": [
+              1672,
+              941
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/cards/illustration/dd3264631df4-a-flock-of-cyber-tims.png",
+      "sha256": "dd3264631df4001ae060705124b5c7925b17c8dd516cb1a3f725fb664b69236d",
+      "bytes": 2647803,
+      "classification": "generated_or_editorial_illustration",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/cards/illustration/dd3264631df4-a-flock-of-cyber-tims.png",
+          "original_metadata": {
+            "id": "sha256:dd3264631df4001ae060705124b5c7925b17c8dd516cb1a3f725fb664b69236d",
+            "sha256": "dd3264631df4001ae060705124b5c7925b17c8dd516cb1a3f725fb664b69236d",
+            "path": "cards/illustration/dd3264631df4-a-flock-of-cyber-tims.png",
+            "bytes": 2647803,
+            "title": "A Flock of Cyber-Tims",
+            "category": "cards/illustration",
+            "provenance_class": "generated_or_editorial_illustration",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_dd74d64d0fb4819181c180f051277581",
+                "file_id": "file_00000000f51081fd94c4b261c7b5223c",
+                "library_path": "/A Flock of Cyber-Tims.png",
+                "created_at": "2026-12-14T21:08:08.222484+00:00",
+                "modified_at": "2026-12-14T21:08:08.222484+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_dd74d64d0fb4819181c180f051277581&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "original_name": "A Flock of Cyber-Tims.png"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null,
+            "dimensions_px": [
+              1672,
+              941
+            ],
+            "recovered_user_request": "make a card for A Flock of Cyber-Tims...same red chrome style as A Flock of Chads. keep “Same claims. New handles.”"
+          }
+        },
+        {
+          "archive": "chad-creative-assets.tar.gz",
+          "member": "Downloads/A Flock of Cyber-Tims.png"
+        }
+      ]
+    },
+    {
+      "path": "creative/cards/illustration/de56ebc59bf8-the-scaffold-shouts.png",
+      "sha256": "de56ebc59bf877f97a8f3db4a124c07d5deb682f173d6e11b00b8d9c9a22a83c",
+      "bytes": 1071075,
+      "classification": "generated_or_editorial_illustration",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/cards/illustration/de56ebc59bf8-the-scaffold-shouts.png",
+          "original_metadata": {
+            "id": "sha256:de56ebc59bf877f97a8f3db4a124c07d5deb682f173d6e11b00b8d9c9a22a83c",
+            "sha256": "de56ebc59bf877f97a8f3db4a124c07d5deb682f173d6e11b00b8d9c9a22a83c",
+            "path": "cards/illustration/de56ebc59bf8-the-scaffold-shouts.png",
+            "bytes": 1071075,
+            "title": "the-scaffold-shouts",
+            "category": "cards/illustration",
+            "provenance_class": "generated_or_editorial_illustration",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_370a4a9839f08191ac404202c31232fd",
+                "file_id": "file_00000000ea9481fd8a430b1f35c9b326",
+                "library_path": "/perl72-dec14-cards.tar",
+                "created_at": "2026-12-15T06:25:12.978090+00:00",
+                "modified_at": "2026-12-15T06:25:12.978090+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_370a4a9839f08191ac404202c31232fd&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "perl72-dec14-cards.tar",
+                "member": "perl72-dec14-cards/cards/the-scaffold-shouts.png",
+                "original_name": "perl72-dec14-cards/cards/the-scaffold-shouts.png"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null,
+            "dimensions_px": [
+              1280,
+              720
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/cards/illustration/f656d2ba7a05-perl72-dec14-cards-preview.jpg",
+      "sha256": "f656d2ba7a053a0412a1b33dc4f78cdf4f1c8f4e1114ecdcb2e870aac8562374",
+      "bytes": 364454,
+      "classification": "generated_or_editorial_illustration",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/cards/illustration/f656d2ba7a05-perl72-dec14-cards-preview.jpg",
+          "original_metadata": {
+            "id": "sha256:f656d2ba7a053a0412a1b33dc4f78cdf4f1c8f4e1114ecdcb2e870aac8562374",
+            "sha256": "f656d2ba7a053a0412a1b33dc4f78cdf4f1c8f4e1114ecdcb2e870aac8562374",
+            "path": "cards/illustration/f656d2ba7a05-perl72-dec14-cards-preview.jpg",
+            "bytes": 364454,
+            "title": "perl72-dec14-cards-preview",
+            "category": "cards/illustration",
+            "provenance_class": "generated_or_editorial_illustration",
+            "style": null,
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_2450168f508c819184ab1b92eba8b849",
+                "file_id": "file_00000000bd3c82a7ade73f690f894eb0",
+                "library_path": "/perl72-dec14-cards-preview.jpg",
+                "created_at": "2026-12-15T06:25:13.536589+00:00",
+                "modified_at": "2026-12-15T06:25:13.536589+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_2450168f508c819184ab1b92eba8b849&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "original_name": "perl72-dec14-cards-preview.jpg"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null,
+            "dimensions_px": [
+              1300,
+              1306
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/cards/illustration/fc235d887446-group-by-turns.png",
+      "sha256": "fc235d887446905f4390278f6ab894bc688e0ccf6725e38d4136b044a9acce6a",
+      "bytes": 1291998,
+      "classification": "generated_or_editorial_illustration",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/cards/illustration/fc235d887446-group-by-turns.png",
+          "original_metadata": {
+            "id": "sha256:fc235d887446905f4390278f6ab894bc688e0ccf6725e38d4136b044a9acce6a",
+            "sha256": "fc235d887446905f4390278f6ab894bc688e0ccf6725e38d4136b044a9acce6a",
+            "path": "cards/illustration/fc235d887446-group-by-turns.png",
+            "bytes": 1291998,
+            "title": "group-by-turns",
+            "category": "cards/illustration",
+            "provenance_class": "generated_or_editorial_illustration",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_370a4a9839f08191ac404202c31232fd",
+                "file_id": "file_00000000ea9481fd8a430b1f35c9b326",
+                "library_path": "/perl72-dec14-cards.tar",
+                "created_at": "2026-12-15T06:25:12.978090+00:00",
+                "modified_at": "2026-12-15T06:25:12.978090+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_370a4a9839f08191ac404202c31232fd&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "perl72-dec14-cards.tar",
+                "member": "perl72-dec14-cards/cards/group-by-turns.png",
+                "original_name": "perl72-dec14-cards/cards/group-by-turns.png"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null,
+            "dimensions_px": [
+              1280,
+              720
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/cards/illustration/ff1de6873828-catherine-and-forgive-swap-places.png",
+      "sha256": "ff1de68738288daa72a9649a549d986f61a01a11995a9445867921587e414f1e",
+      "bytes": 1892419,
+      "classification": "generated_or_editorial_illustration",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/cards/illustration/ff1de6873828-catherine-and-forgive-swap-places.png",
+          "original_metadata": {
+            "id": "sha256:ff1de68738288daa72a9649a549d986f61a01a11995a9445867921587e414f1e",
+            "sha256": "ff1de68738288daa72a9649a549d986f61a01a11995a9445867921587e414f1e",
+            "path": "cards/illustration/ff1de6873828-catherine-and-forgive-swap-places.png",
+            "bytes": 1892419,
+            "title": "Catherine and forgive swap places",
+            "category": "cards/illustration",
+            "provenance_class": "generated_or_editorial_illustration",
+            "style": null,
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_b657a61f1e8881918b42c70fbb05f3b0",
+                "file_id": "file_00000000d64082a7ab7a49d5e1a2f3e5",
+                "library_path": "/Catherine and forgive swap places.png",
+                "created_at": "2026-12-14T04:23:20.137767+00:00",
+                "modified_at": "2026-12-14T04:23:20.137767+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_b657a61f1e8881918b42c70fbb05f3b0&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "original_name": "Catherine and forgive swap places.png"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null,
+            "dimensions_px": [
+              1672,
+              941
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/cards/illustration/the-flock-takes-turns-archive-monitors (1).png",
+      "sha256": "44f9aea095f75e4752e308a20565e0bacd297cdb3c4959edb02547dc5f9fcbaa",
+      "bytes": 2717284,
+      "classification": "editorial_artwork_or_composite",
+      "sources": [
+        {
+          "archive": "chad-creative-assets.tar.gz",
+          "member": "Downloads/the-flock-takes-turns-archive-monitors (1).png"
+        },
+        {
+          "archive": "chad-creative-assets.tar.gz",
+          "member": "Downloads/the-flock-takes-turns-archive-monitors.png"
+        }
+      ]
+    },
+    {
+      "path": "creative/prompts/35b62148397a-image-prompts.md",
+      "sha256": "35b62148397a56da56b8d9a842e01430833376b8e019bf456db8aa97c91bbfe9",
+      "bytes": 3328,
+      "classification": "style_or_prompt",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/prompts/35b62148397a-image-prompts.md",
+          "original_metadata": {
+            "id": "sha256:35b62148397a56da56b8d9a842e01430833376b8e019bf456db8aa97c91bbfe9",
+            "sha256": "35b62148397a56da56b8d9a842e01430833376b8e019bf456db8aa97c91bbfe9",
+            "path": "prompts/35b62148397a-image-prompts.md",
+            "bytes": 3328,
+            "title": "image-prompts",
+            "category": "prompts",
+            "provenance_class": "style_or_prompt",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_584c518951b08191844090dca4b5039a",
+                "file_id": "file_0000000099e481fd8d103eaf6ade3b70",
+                "library_path": "/32-chads-on-a-wall-handoff.tar",
+                "created_at": "2026-12-15T04:26:01.400480+00:00",
+                "modified_at": "2026-12-15T04:26:01.400480+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_584c518951b08191844090dca4b5039a&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-on-a-wall-handoff.tar",
+                "member": "32-chads-on-a-wall-handoff/provenance/image-prompts.md",
+                "original_name": "32-chads-on-a-wall-handoff/provenance/image-prompts.md"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/prompts/5ae30e84a868-chad-style-definition.txt",
+      "sha256": "5ae30e84a868181485b57197a28344ce366628634fafcaf5069c81e11893569c",
+      "bytes": 3766,
+      "classification": "style_or_prompt",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/prompts/5ae30e84a868-chad-style-definition.txt",
+          "original_metadata": {
+            "id": "sha256:5ae30e84a868181485b57197a28344ce366628634fafcaf5069c81e11893569c",
+            "sha256": "5ae30e84a868181485b57197a28344ce366628634fafcaf5069c81e11893569c",
+            "path": "prompts/5ae30e84a868-chad-style-definition.txt",
+            "bytes": 3766,
+            "title": "CHAD-STYLE-DEFINITION",
+            "category": "prompts",
+            "provenance_class": "style_or_prompt",
+            "style": null,
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_a3ed48c13f9c8191b87df49c600623cd",
+                "file_id": "file_00000000606082a7acb6ec19d317f278",
+                "library_path": "/CHAD-STYLE-DEFINITION.txt",
+                "created_at": "2026-12-15T04:04:42.123070+00:00",
+                "modified_at": "2026-12-15T04:04:42.123070+00:00",
+                "model_generated_metadata": false,
+                "url": "https://chatgpt.com/library?file_id=libfile_a3ed48c13f9c8191b87df49c600623cd&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "original_name": "CHAD-STYLE-DEFINITION.txt"
+              },
+              {
+                "type": "library",
+                "library_file_id": "libfile_584c518951b08191844090dca4b5039a",
+                "file_id": "file_0000000099e481fd8d103eaf6ade3b70",
+                "library_path": "/32-chads-on-a-wall-handoff.tar",
+                "created_at": "2026-12-15T04:26:01.400480+00:00",
+                "modified_at": "2026-12-15T04:26:01.400480+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_584c518951b08191844090dca4b5039a&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-on-a-wall-handoff.tar",
+                "member": "32-chads-on-a-wall-handoff/references/CHAD-STYLE-DEFINITION.txt",
+                "original_name": "32-chads-on-a-wall-handoff/references/CHAD-STYLE-DEFINITION.txt"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/prompts/CHAD-STYLE-DEFINITION.txt",
+      "sha256": "5d73b396ee03fb555e0d954ed47e00acae5f4d1ef7aae44e2955640f777fa519",
+      "bytes": 4024,
+      "classification": "style_instruction",
+      "sources": [
+        {
+          "archive": "chad-creative-assets.tar.gz",
+          "member": "CHAD-STYLE-DEFINITION.txt"
+        }
+      ]
+    },
+    {
+      "path": "creative/prompts/a063d0f2a93b-chad-wall-tweak-for-chatgpt.txt",
+      "sha256": "a063d0f2a93bebd12035cd670b7e67ee5f7b70b492238ac132c52407ce694f6c",
+      "bytes": 812,
+      "classification": "style_or_prompt",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/prompts/a063d0f2a93b-chad-wall-tweak-for-chatgpt.txt",
+          "original_metadata": {
+            "id": "sha256:a063d0f2a93bebd12035cd670b7e67ee5f7b70b492238ac132c52407ce694f6c",
+            "sha256": "a063d0f2a93bebd12035cd670b7e67ee5f7b70b492238ac132c52407ce694f6c",
+            "path": "prompts/a063d0f2a93b-chad-wall-tweak-for-chatgpt.txt",
+            "bytes": 812,
+            "title": "CHAD-WALL-TWEAK-FOR-CHATGPT",
+            "category": "prompts",
+            "provenance_class": "style_or_prompt",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_1d1f336d7f0081919738f8afaa3fc9a5",
+                "file_id": "file_000000003d2c82a7a6cfb37f3034d260",
+                "library_path": "/CHAD-WALL-TWEAK-FOR-CHATGPT.txt",
+                "created_at": "2026-12-15T04:14:01.894924+00:00",
+                "modified_at": "2026-12-15T04:14:01.894924+00:00",
+                "model_generated_metadata": false,
+                "url": "https://chatgpt.com/library?file_id=libfile_1d1f336d7f0081919738f8afaa3fc9a5&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "original_name": "CHAD-WALL-TWEAK-FOR-CHATGPT.txt"
+              },
+              {
+                "type": "library",
+                "library_file_id": "libfile_584c518951b08191844090dca4b5039a",
+                "file_id": "file_0000000099e481fd8d103eaf6ade3b70",
+                "library_path": "/32-chads-on-a-wall-handoff.tar",
+                "created_at": "2026-12-15T04:26:01.400480+00:00",
+                "modified_at": "2026-12-15T04:26:01.400480+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_584c518951b08191844090dca4b5039a&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-on-a-wall-handoff.tar",
+                "member": "32-chads-on-a-wall-handoff/references/CHAD-WALL-TWEAK-FOR-CHATGPT.txt",
+                "original_name": "32-chads-on-a-wall-handoff/references/CHAD-WALL-TWEAK-FOR-CHATGPT.txt"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        },
+        {
+          "archive": "chad-creative-assets.tar.gz",
+          "member": "CHAD-WALL-TWEAK-FOR-CHATGPT.txt"
+        }
+      ]
+    },
+    {
+      "path": "creative/support/06a9edbf54db-project.md",
+      "sha256": "06a9edbf54db83f41b7194e772d686f7fff34a078fe8d4a2e0d2c66a5d9a6fe0",
+      "bytes": 2090,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/06a9edbf54db-project.md",
+          "original_metadata": {
+            "id": "sha256:06a9edbf54db83f41b7194e772d686f7fff34a078fe8d4a2e0d2c66a5d9a6fe0",
+            "sha256": "06a9edbf54db83f41b7194e772d686f7fff34a078fe8d4a2e0d2c66a5d9a6fe0",
+            "path": "support/06a9edbf54db-project.md",
+            "bytes": 2090,
+            "title": "PROJECT",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": null,
+            "sources": [
+              {
+                "type": "github",
+                "repository": "roadshowpractice/bot-tracker",
+                "repo_path": "projects/ldc-timeline/PROJECT.md",
+                "git_blob_sha": "e58dcbd052b8d5a3e41d30839ffb8e64bba66db4",
+                "url": "https://github.com/roadshowpractice/bot-tracker/blob/HEAD/projects/ldc-timeline/PROJECT.md",
+                "created_at": null,
+                "original_name": "projects/ldc-timeline/PROJECT.md"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/1e38418ca054-dec-08-burst.tsv",
+      "sha256": "1e38418ca0546cfe028878c29e20dc0bd7110f6ce2f497389d14d7df9daa25f0",
+      "bytes": 6544,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/1e38418ca054-dec-08-burst.tsv",
+          "original_metadata": {
+            "id": "sha256:1e38418ca0546cfe028878c29e20dc0bd7110f6ce2f497389d14d7df9daa25f0",
+            "sha256": "1e38418ca0546cfe028878c29e20dc0bd7110f6ce2f497389d14d7df9daa25f0",
+            "path": "support/1e38418ca054-dec-08-burst.tsv",
+            "bytes": 6544,
+            "title": "dec-08-burst",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_584c518951b08191844090dca4b5039a",
+                "file_id": "file_0000000099e481fd8d103eaf6ade3b70",
+                "library_path": "/32-chads-on-a-wall-handoff.tar",
+                "created_at": "2026-12-15T04:26:01.400480+00:00",
+                "modified_at": "2026-12-15T04:26:01.400480+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_584c518951b08191844090dca4b5039a&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-on-a-wall-handoff.tar",
+                "member": "32-chads-on-a-wall-handoff/artwork/32-chads-on-a-wall/dec-08-burst.tsv",
+                "original_name": "32-chads-on-a-wall-handoff/artwork/32-chads-on-a-wall/dec-08-burst.tsv"
+              },
+              {
+                "type": "library",
+                "library_file_id": "libfile_2884db294ac8819186ebaa903b0f0cce",
+                "file_id": "file_00000000beec81fd810e5e686cf58422",
+                "library_path": "/32-chads-on-a-wall-repo-kit.zip",
+                "created_at": "2026-12-15T04:21:38.358501+00:00",
+                "modified_at": "2026-12-15T04:21:38.358501+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_2884db294ac8819186ebaa903b0f0cce&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-on-a-wall-repo-kit.zip",
+                "member": "artwork/32-chads-on-a-wall/dec-08-burst.tsv",
+                "original_name": "artwork/32-chads-on-a-wall/dec-08-burst.tsv"
+              },
+              {
+                "type": "library",
+                "library_file_id": "libfile_4235e43542748191886f526a04301d23",
+                "file_id": "file_00000000e25081fda0d75f54d7f9cf73",
+                "library_path": "/32-chads-transcript-review-kit.tar",
+                "created_at": "2026-12-15T04:30:01.301498+00:00",
+                "modified_at": "2026-12-15T04:30:01.301498+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_4235e43542748191886f526a04301d23&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-transcript-review-kit.tar",
+                "member": "transcript-review-kit/dec-08-burst.tsv",
+                "original_name": "transcript-review-kit/dec-08-burst.tsv"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/1fee420cfcf2-start-here.md",
+      "sha256": "1fee420cfcf2af2d0380cfb967cc1a8cc59af4a48870861beb592e367f8a2a33",
+      "bytes": 1593,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/1fee420cfcf2-start-here.md",
+          "original_metadata": {
+            "id": "sha256:1fee420cfcf2af2d0380cfb967cc1a8cc59af4a48870861beb592e367f8a2a33",
+            "sha256": "1fee420cfcf2af2d0380cfb967cc1a8cc59af4a48870861beb592e367f8a2a33",
+            "path": "support/1fee420cfcf2-start-here.md",
+            "bytes": 1593,
+            "title": "START-HERE",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_b856dd62b2308191bacca18efa7fe500",
+                "file_id": "file_00000000eba882a7928dd7de71a93186",
+                "library_path": "/one-fairytale-publication-handoff.tar",
+                "created_at": "2026-12-15T05:16:30.433059+00:00",
+                "modified_at": "2026-12-15T05:16:30.433059+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_b856dd62b2308191bacca18efa7fe500&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "one-fairytale-publication-handoff.tar",
+                "member": "one-fairytale-publication-handoff/START-HERE.md",
+                "original_name": "one-fairytale-publication-handoff/START-HERE.md"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/2763dae53f98-extract-channel-ids.py",
+      "sha256": "2763dae53f98ab167f5cc527e23ca0827aba74a7707ad2cd5b4c37f06ba28250",
+      "bytes": 604,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/2763dae53f98-extract-channel-ids.py",
+          "original_metadata": {
+            "id": "sha256:2763dae53f98ab167f5cc527e23ca0827aba74a7707ad2cd5b4c37f06ba28250",
+            "sha256": "2763dae53f98ab167f5cc527e23ca0827aba74a7707ad2cd5b4c37f06ba28250",
+            "path": "support/2763dae53f98-extract-channel-ids.py",
+            "bytes": 604,
+            "title": "extract-channel-ids",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_584c518951b08191844090dca4b5039a",
+                "file_id": "file_0000000099e481fd8d103eaf6ade3b70",
+                "library_path": "/32-chads-on-a-wall-handoff.tar",
+                "created_at": "2026-12-15T04:26:01.400480+00:00",
+                "modified_at": "2026-12-15T04:26:01.400480+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_584c518951b08191844090dca4b5039a&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-on-a-wall-handoff.tar",
+                "member": "32-chads-on-a-wall-handoff/provenance/extract-channel-ids.py",
+                "original_name": "32-chads-on-a-wall-handoff/provenance/extract-channel-ids.py"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/2e839c7e9a99-result.md",
+      "sha256": "2e839c7e9a99ad170137d5e5d82c772b3d5f2153fc5fb4716faaf01d1601fbde",
+      "bytes": 1482,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/2e839c7e9a99-result.md",
+          "original_metadata": {
+            "id": "sha256:2e839c7e9a99ad170137d5e5d82c772b3d5f2153fc5fb4716faaf01d1601fbde",
+            "sha256": "2e839c7e9a99ad170137d5e5d82c772b3d5f2153fc5fb4716faaf01d1601fbde",
+            "path": "support/2e839c7e9a99-result.md",
+            "bytes": 1482,
+            "title": "result",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": null,
+            "sources": [
+              {
+                "type": "github",
+                "repository": "roadshowpractice/mimesis",
+                "repo_path": "docs/cases/ldc-car-two-scenes/result.md",
+                "git_blob_sha": "5fe3b67c7512a707953e5b8505c1e6196c5e2f8b",
+                "url": "https://github.com/roadshowpractice/mimesis/blob/HEAD/docs/cases/ldc-car-two-scenes/result.md",
+                "created_at": null,
+                "original_name": "docs/cases/ldc-car-two-scenes/result.md"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/30c4c3ec6e39-readme.md",
+      "sha256": "30c4c3ec6e39eaf5e6a5dbc2f3d1ad4175d35b1c2bd6678e56db90bae30d49ee",
+      "bytes": 4077,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/30c4c3ec6e39-readme.md",
+          "original_metadata": {
+            "id": "sha256:30c4c3ec6e39eaf5e6a5dbc2f3d1ad4175d35b1c2bd6678e56db90bae30d49ee",
+            "sha256": "30c4c3ec6e39eaf5e6a5dbc2f3d1ad4175d35b1c2bd6678e56db90bae30d49ee",
+            "path": "support/30c4c3ec6e39-readme.md",
+            "bytes": 4077,
+            "title": "README",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": null,
+            "sources": [
+              {
+                "type": "github",
+                "repository": "roadshowpractice/bot-tracker",
+                "repo_path": "test-space/ldc-longs-19/README.md",
+                "git_blob_sha": "658619c935fe6afd568797b91c4800675624b3e7",
+                "url": "https://github.com/roadshowpractice/bot-tracker/blob/HEAD/test-space/ldc-longs-19/README.md",
+                "created_at": null,
+                "original_name": "test-space/ldc-longs-19/README.md"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/340fd91ca3d1-ldc-repo.md",
+      "sha256": "340fd91ca3d1ad28074eb017116cce0904cac4aa6a53f0ba2a9e1c9e8f2060d5",
+      "bytes": 5045,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/340fd91ca3d1-ldc-repo.md",
+          "original_metadata": {
+            "id": "sha256:340fd91ca3d1ad28074eb017116cce0904cac4aa6a53f0ba2a9e1c9e8f2060d5",
+            "sha256": "340fd91ca3d1ad28074eb017116cce0904cac4aa6a53f0ba2a9e1c9e8f2060d5",
+            "path": "support/340fd91ca3d1-ldc-repo.md",
+            "bytes": 5045,
+            "title": "ldc-repo",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": null,
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_f3ef4bc875b8819185ed204347863488",
+                "file_id": "file_00000000f4c082a7b1f813c08c21ae2b",
+                "library_path": "/ldc-repo.md",
+                "created_at": "2026-12-14T19:57:38.271916+00:00",
+                "modified_at": "2026-12-14T19:57:50.756180+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_f3ef4bc875b8819185ed204347863488&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "original_name": "ldc-repo.md"
+              },
+              {
+                "type": "github",
+                "repository": "roadshowpractice/ldc",
+                "repo_path": "docs/ldc-repo-spec.md",
+                "git_blob_sha": "39c3ff06e7a8f580e484a71907050b778d868308",
+                "url": "https://github.com/roadshowpractice/ldc/blob/HEAD/docs/ldc-repo-spec.md",
+                "created_at": null,
+                "original_name": "docs/ldc-repo-spec.md"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/40ca93a1ecf7-sha256sums",
+      "sha256": "40ca93a1ecf789dd567b2dbdc5b662483690e591d1c960c321d1d6fc01861887",
+      "bytes": 398,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/40ca93a1ecf7-sha256sums",
+          "original_metadata": {
+            "id": "sha256:40ca93a1ecf789dd567b2dbdc5b662483690e591d1c960c321d1d6fc01861887",
+            "sha256": "40ca93a1ecf789dd567b2dbdc5b662483690e591d1c960c321d1d6fc01861887",
+            "path": "support/40ca93a1ecf7-sha256sums",
+            "bytes": 398,
+            "title": "SHA256SUMS",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": null,
+            "sources": [
+              {
+                "type": "github",
+                "repository": "roadshowpractice/mimesis",
+                "repo_path": "docs/cases/ldc-car-two-scenes/SHA256SUMS",
+                "git_blob_sha": "fc2fa08e4ce5e7972062a75b7612a21fda7c2508",
+                "url": "https://github.com/roadshowpractice/mimesis/blob/HEAD/docs/cases/ldc-car-two-scenes/SHA256SUMS",
+                "created_at": null,
+                "original_name": "docs/cases/ldc-car-two-scenes/SHA256SUMS"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/40d038089329-ldc-recovery.md",
+      "sha256": "40d038089329909957213a5b62a5d3efac659943d91060bb93daa03fb6e422bb",
+      "bytes": 1791,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/40d038089329-ldc-recovery.md",
+          "original_metadata": {
+            "id": "sha256:40d038089329909957213a5b62a5d3efac659943d91060bb93daa03fb6e422bb",
+            "sha256": "40d038089329909957213a5b62a5d3efac659943d91060bb93daa03fb6e422bb",
+            "path": "support/40d038089329-ldc-recovery.md",
+            "bytes": 1791,
+            "title": "ldc-recovery",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": null,
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_0b539e63ff0081918369030d9e76f37a",
+                "file_id": "file_00000000910881fd87dff7ab1ea164ef",
+                "library_path": "/ldc-recovery.md",
+                "created_at": "2026-12-14T20:24:52.988557+00:00",
+                "modified_at": "2026-12-14T20:32:38.974238+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_0b539e63ff0081918369030d9e76f37a&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "original_name": "ldc-recovery.md"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/47666ae3f6c6-manifest.json",
+      "sha256": "47666ae3f6c666345a48ff50989dc1c56d78c9c7f3a4c0b44b7a6c621cf837dc",
+      "bytes": 3366,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/47666ae3f6c6-manifest.json",
+          "original_metadata": {
+            "id": "sha256:47666ae3f6c666345a48ff50989dc1c56d78c9c7f3a4c0b44b7a6c621cf837dc",
+            "sha256": "47666ae3f6c666345a48ff50989dc1c56d78c9c7f3a4c0b44b7a6c621cf837dc",
+            "path": "support/47666ae3f6c6-manifest.json",
+            "bytes": 3366,
+            "title": "manifest",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": null,
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_370a4a9839f08191ac404202c31232fd",
+                "file_id": "file_00000000ea9481fd8a430b1f35c9b326",
+                "library_path": "/perl72-dec14-cards.tar",
+                "created_at": "2026-12-15T06:25:12.978090+00:00",
+                "modified_at": "2026-12-15T06:25:12.978090+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_370a4a9839f08191ac404202c31232fd&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "perl72-dec14-cards.tar",
+                "member": "perl72-dec14-cards/manifest.json",
+                "original_name": "perl72-dec14-cards/manifest.json"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/4c84d0d3791d-public-dates-page-1.jsonl",
+      "sha256": "4c84d0d3791ded8696269d260e062aad7e09a28771cf645135e3fe74f9e18d14",
+      "bytes": 7486,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/4c84d0d3791d-public-dates-page-1.jsonl",
+          "original_metadata": {
+            "id": "sha256:4c84d0d3791ded8696269d260e062aad7e09a28771cf645135e3fe74f9e18d14",
+            "sha256": "4c84d0d3791ded8696269d260e062aad7e09a28771cf645135e3fe74f9e18d14",
+            "path": "support/4c84d0d3791d-public-dates-page-1.jsonl",
+            "bytes": 7486,
+            "title": "public-dates-page-1",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_584c518951b08191844090dca4b5039a",
+                "file_id": "file_0000000099e481fd8d103eaf6ade3b70",
+                "library_path": "/32-chads-on-a-wall-handoff.tar",
+                "created_at": "2026-12-15T04:26:01.400480+00:00",
+                "modified_at": "2026-12-15T04:26:01.400480+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_584c518951b08191844090dca4b5039a&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-on-a-wall-handoff.tar",
+                "member": "32-chads-on-a-wall-handoff/artwork/32-chads-on-a-wall/public-dates-page-1.jsonl",
+                "original_name": "32-chads-on-a-wall-handoff/artwork/32-chads-on-a-wall/public-dates-page-1.jsonl"
+              },
+              {
+                "type": "library",
+                "library_file_id": "libfile_2884db294ac8819186ebaa903b0f0cce",
+                "file_id": "file_00000000beec81fd810e5e686cf58422",
+                "library_path": "/32-chads-on-a-wall-repo-kit.zip",
+                "created_at": "2026-12-15T04:21:38.358501+00:00",
+                "modified_at": "2026-12-15T04:21:38.358501+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_2884db294ac8819186ebaa903b0f0cce&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-on-a-wall-repo-kit.zip",
+                "member": "artwork/32-chads-on-a-wall/public-dates-page-1.jsonl",
+                "original_name": "artwork/32-chads-on-a-wall/public-dates-page-1.jsonl"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/542cf0b50815-readme.md",
+      "sha256": "542cf0b50815b4288feb199336b8fd1674251b51000abd362aa158bbcdc949f8",
+      "bytes": 1709,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/542cf0b50815-readme.md",
+          "original_metadata": {
+            "id": "sha256:542cf0b50815b4288feb199336b8fd1674251b51000abd362aa158bbcdc949f8",
+            "sha256": "542cf0b50815b4288feb199336b8fd1674251b51000abd362aa158bbcdc949f8",
+            "path": "support/542cf0b50815-readme.md",
+            "bytes": 1709,
+            "title": "README",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_584c518951b08191844090dca4b5039a",
+                "file_id": "file_0000000099e481fd8d103eaf6ade3b70",
+                "library_path": "/32-chads-on-a-wall-handoff.tar",
+                "created_at": "2026-12-15T04:26:01.400480+00:00",
+                "modified_at": "2026-12-15T04:26:01.400480+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_584c518951b08191844090dca4b5039a&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-on-a-wall-handoff.tar",
+                "member": "32-chads-on-a-wall-handoff/artwork/32-chads-on-a-wall/README.md",
+                "original_name": "32-chads-on-a-wall-handoff/artwork/32-chads-on-a-wall/README.md"
+              },
+              {
+                "type": "library",
+                "library_file_id": "libfile_2884db294ac8819186ebaa903b0f0cce",
+                "file_id": "file_00000000beec81fd810e5e686cf58422",
+                "library_path": "/32-chads-on-a-wall-repo-kit.zip",
+                "created_at": "2026-12-15T04:21:38.358501+00:00",
+                "modified_at": "2026-12-15T04:21:38.358501+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_2884db294ac8819186ebaa903b0f0cce&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-on-a-wall-repo-kit.zip",
+                "member": "artwork/32-chads-on-a-wall/README.md",
+                "original_name": "artwork/32-chads-on-a-wall/README.md"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/54bf827eb994-dejavusansmono.ttf",
+      "sha256": "54bf827eb99404e8f430c330ad30f063334f637eba0109b6a18d4f566a8e9dd8",
+      "bytes": 343140,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/54bf827eb994-dejavusansmono.ttf",
+          "original_metadata": {
+            "id": "sha256:54bf827eb99404e8f430c330ad30f063334f637eba0109b6a18d4f566a8e9dd8",
+            "sha256": "54bf827eb99404e8f430c330ad30f063334f637eba0109b6a18d4f566a8e9dd8",
+            "path": "support/54bf827eb994-dejavusansmono.ttf",
+            "bytes": 343140,
+            "title": "DejaVuSansMono",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_584c518951b08191844090dca4b5039a",
+                "file_id": "file_0000000099e481fd8d103eaf6ade3b70",
+                "library_path": "/32-chads-on-a-wall-handoff.tar",
+                "created_at": "2026-12-15T04:26:01.400480+00:00",
+                "modified_at": "2026-12-15T04:26:01.400480+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_584c518951b08191844090dca4b5039a&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-on-a-wall-handoff.tar",
+                "member": "32-chads-on-a-wall-handoff/fonts/DejaVuSansMono.ttf",
+                "original_name": "32-chads-on-a-wall-handoff/fonts/DejaVuSansMono.ttf"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/60b32fc4b999-channel-page-2-ids.txt",
+      "sha256": "60b32fc4b999cb4a6e0bf78e125c883e1f3fd756960acac29c8b337867dda8f7",
+      "bytes": 576,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/60b32fc4b999-channel-page-2-ids.txt",
+          "original_metadata": {
+            "id": "sha256:60b32fc4b999cb4a6e0bf78e125c883e1f3fd756960acac29c8b337867dda8f7",
+            "sha256": "60b32fc4b999cb4a6e0bf78e125c883e1f3fd756960acac29c8b337867dda8f7",
+            "path": "support/60b32fc4b999-channel-page-2-ids.txt",
+            "bytes": 576,
+            "title": "channel-page-2-ids",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_584c518951b08191844090dca4b5039a",
+                "file_id": "file_0000000099e481fd8d103eaf6ade3b70",
+                "library_path": "/32-chads-on-a-wall-handoff.tar",
+                "created_at": "2026-12-15T04:26:01.400480+00:00",
+                "modified_at": "2026-12-15T04:26:01.400480+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_584c518951b08191844090dca4b5039a&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-on-a-wall-handoff.tar",
+                "member": "32-chads-on-a-wall-handoff/provenance/channel-page-2-ids.txt",
+                "original_name": "32-chads-on-a-wall-handoff/provenance/channel-page-2-ids.txt"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/63d3ba759d12-dejavu-license.txt",
+      "sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+      "bytes": 3859,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/63d3ba759d12-dejavu-license.txt",
+          "original_metadata": {
+            "id": "sha256:63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+            "sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+            "path": "support/63d3ba759d12-dejavu-license.txt",
+            "bytes": 3859,
+            "title": "DejaVu-license",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_584c518951b08191844090dca4b5039a",
+                "file_id": "file_0000000099e481fd8d103eaf6ade3b70",
+                "library_path": "/32-chads-on-a-wall-handoff.tar",
+                "created_at": "2026-12-15T04:26:01.400480+00:00",
+                "modified_at": "2026-12-15T04:26:01.400480+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_584c518951b08191844090dca4b5039a&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-on-a-wall-handoff.tar",
+                "member": "32-chads-on-a-wall-handoff/fonts/DejaVu-license.txt",
+                "original_name": "32-chads-on-a-wall-handoff/fonts/DejaVu-license.txt"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/6cd8a241b6b3-public-dates-page-2.jsonl",
+      "sha256": "6cd8a241b6b3c69a3adba657a7b61a0a2ae5c7c2ef9c255605ab4fb48dd6f450",
+      "bytes": 8047,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/6cd8a241b6b3-public-dates-page-2.jsonl",
+          "original_metadata": {
+            "id": "sha256:6cd8a241b6b3c69a3adba657a7b61a0a2ae5c7c2ef9c255605ab4fb48dd6f450",
+            "sha256": "6cd8a241b6b3c69a3adba657a7b61a0a2ae5c7c2ef9c255605ab4fb48dd6f450",
+            "path": "support/6cd8a241b6b3-public-dates-page-2.jsonl",
+            "bytes": 8047,
+            "title": "public-dates-page-2",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_584c518951b08191844090dca4b5039a",
+                "file_id": "file_0000000099e481fd8d103eaf6ade3b70",
+                "library_path": "/32-chads-on-a-wall-handoff.tar",
+                "created_at": "2026-12-15T04:26:01.400480+00:00",
+                "modified_at": "2026-12-15T04:26:01.400480+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_584c518951b08191844090dca4b5039a&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-on-a-wall-handoff.tar",
+                "member": "32-chads-on-a-wall-handoff/artwork/32-chads-on-a-wall/public-dates-page-2.jsonl",
+                "original_name": "32-chads-on-a-wall-handoff/artwork/32-chads-on-a-wall/public-dates-page-2.jsonl"
+              },
+              {
+                "type": "library",
+                "library_file_id": "libfile_2884db294ac8819186ebaa903b0f0cce",
+                "file_id": "file_00000000beec81fd810e5e686cf58422",
+                "library_path": "/32-chads-on-a-wall-repo-kit.zip",
+                "created_at": "2026-12-15T04:21:38.358501+00:00",
+                "modified_at": "2026-12-15T04:21:38.358501+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_2884db294ac8819186ebaa903b0f0cce&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-on-a-wall-repo-kit.zip",
+                "member": "artwork/32-chads-on-a-wall/public-dates-page-2.jsonl",
+                "original_name": "artwork/32-chads-on-a-wall/public-dates-page-2.jsonl"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/787d3713633b-2026-12-12_ziggy-bridge-and-latterdaychad-reversescrape.md",
+      "sha256": "787d3713633bdafd9ab89219078d42442c6fa81e7b7c6697414e22916e66c972",
+      "bytes": 14123,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/787d3713633b-2026-12-12_ziggy-bridge-and-latterdaychad-reversescrape.md",
+          "original_metadata": {
+            "id": "sha256:787d3713633bdafd9ab89219078d42442c6fa81e7b7c6697414e22916e66c972",
+            "sha256": "787d3713633bdafd9ab89219078d42442c6fa81e7b7c6697414e22916e66c972",
+            "path": "support/787d3713633b-2026-12-12_ziggy-bridge-and-latterdaychad-reversescrape.md",
+            "bytes": 14123,
+            "title": "2026-12-12_ziggy-bridge-and-latterdaychad-reversescrape",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": null,
+            "sources": [
+              {
+                "type": "github",
+                "repository": "roadshowpractice/dl_wm",
+                "repo_path": "docs/2026-12-12_ziggy-bridge-and-latterdaychad-reversescrape.md",
+                "git_blob_sha": "8d4bff7d4853687fbc738102de369f2b02a4cdad",
+                "url": "https://github.com/roadshowpractice/dl_wm/blob/HEAD/docs/2026-12-12_ziggy-bridge-and-latterdaychad-reversescrape.md",
+                "created_at": null,
+                "original_name": "docs/2026-12-12_ziggy-bridge-and-latterdaychad-reversescrape.md"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/7f8726b1ff8d-fetch-portraits.py",
+      "sha256": "7f8726b1ff8db8ea4b2804245d2024eac1392bbb787177f75ca33cc65e72f32c",
+      "bytes": 929,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/7f8726b1ff8d-fetch-portraits.py",
+          "original_metadata": {
+            "id": "sha256:7f8726b1ff8db8ea4b2804245d2024eac1392bbb787177f75ca33cc65e72f32c",
+            "sha256": "7f8726b1ff8db8ea4b2804245d2024eac1392bbb787177f75ca33cc65e72f32c",
+            "path": "support/7f8726b1ff8d-fetch-portraits.py",
+            "bytes": 929,
+            "title": "fetch-portraits",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_584c518951b08191844090dca4b5039a",
+                "file_id": "file_0000000099e481fd8d103eaf6ade3b70",
+                "library_path": "/32-chads-on-a-wall-handoff.tar",
+                "created_at": "2026-12-15T04:26:01.400480+00:00",
+                "modified_at": "2026-12-15T04:26:01.400480+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_584c518951b08191844090dca4b5039a&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-on-a-wall-handoff.tar",
+                "member": "32-chads-on-a-wall-handoff/artwork/32-chads-on-a-wall/fetch-portraits.py",
+                "original_name": "32-chads-on-a-wall-handoff/artwork/32-chads-on-a-wall/fetch-portraits.py"
+              },
+              {
+                "type": "library",
+                "library_file_id": "libfile_2884db294ac8819186ebaa903b0f0cce",
+                "file_id": "file_00000000beec81fd810e5e686cf58422",
+                "library_path": "/32-chads-on-a-wall-repo-kit.zip",
+                "created_at": "2026-12-15T04:21:38.358501+00:00",
+                "modified_at": "2026-12-15T04:21:38.358501+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_2884db294ac8819186ebaa903b0f0cce&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-on-a-wall-repo-kit.zip",
+                "member": "artwork/32-chads-on-a-wall/fetch-portraits.py",
+                "original_name": "artwork/32-chads-on-a-wall/fetch-portraits.py"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/85ae2870eb23-lda-publication-ledger.md",
+      "sha256": "85ae2870eb233ef74ccf35fde2f6f268229c1cb9b265f0c7eb31ea79fd06c6e0",
+      "bytes": 16069,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/85ae2870eb23-lda-publication-ledger.md",
+          "original_metadata": {
+            "id": "sha256:85ae2870eb233ef74ccf35fde2f6f268229c1cb9b265f0c7eb31ea79fd06c6e0",
+            "sha256": "85ae2870eb233ef74ccf35fde2f6f268229c1cb9b265f0c7eb31ea79fd06c6e0",
+            "path": "support/85ae2870eb23-lda-publication-ledger.md",
+            "bytes": 16069,
+            "title": "lda-publication-ledger",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": null,
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_9c7b997ad3e481918e8bc45f8c9c068d",
+                "file_id": "file_00000000aec082a791e8b66efe57e8e8",
+                "library_path": "/lda-publication-ledger.md",
+                "created_at": "2026-12-14T04:16:54.385349+00:00",
+                "modified_at": "2026-12-14T04:16:54.385349+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_9c7b997ad3e481918e8bc45f8c9c068d&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "original_name": "lda-publication-ledger.md"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/8e330c18dcd8-fetch-frames.py",
+      "sha256": "8e330c18dcd8e80348b09a53d69ee0ef804e081ad31b8c13ca5601e87723cabc",
+      "bytes": 1210,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/8e330c18dcd8-fetch-frames.py",
+          "original_metadata": {
+            "id": "sha256:8e330c18dcd8e80348b09a53d69ee0ef804e081ad31b8c13ca5601e87723cabc",
+            "sha256": "8e330c18dcd8e80348b09a53d69ee0ef804e081ad31b8c13ca5601e87723cabc",
+            "path": "support/8e330c18dcd8-fetch-frames.py",
+            "bytes": 1210,
+            "title": "fetch-frames",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_584c518951b08191844090dca4b5039a",
+                "file_id": "file_0000000099e481fd8d103eaf6ade3b70",
+                "library_path": "/32-chads-on-a-wall-handoff.tar",
+                "created_at": "2026-12-15T04:26:01.400480+00:00",
+                "modified_at": "2026-12-15T04:26:01.400480+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_584c518951b08191844090dca4b5039a&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-on-a-wall-handoff.tar",
+                "member": "32-chads-on-a-wall-handoff/artwork/32-chads-on-a-wall/fetch-frames.py",
+                "original_name": "32-chads-on-a-wall-handoff/artwork/32-chads-on-a-wall/fetch-frames.py"
+              },
+              {
+                "type": "library",
+                "library_file_id": "libfile_2884db294ac8819186ebaa903b0f0cce",
+                "file_id": "file_00000000beec81fd810e5e686cf58422",
+                "library_path": "/32-chads-on-a-wall-repo-kit.zip",
+                "created_at": "2026-12-15T04:21:38.358501+00:00",
+                "modified_at": "2026-12-15T04:21:38.358501+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_2884db294ac8819186ebaa903b0f0cce&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-on-a-wall-repo-kit.zip",
+                "member": "artwork/32-chads-on-a-wall/fetch-frames.py",
+                "original_name": "artwork/32-chads-on-a-wall/fetch-frames.py"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/8f6c9c2f4ce7-render-wall.py",
+      "sha256": "8f6c9c2f4ce72a862aa71f8852b43403b56ce33f70472e0ee87510a20acf4f0a",
+      "bytes": 2858,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/8f6c9c2f4ce7-render-wall.py",
+          "original_metadata": {
+            "id": "sha256:8f6c9c2f4ce72a862aa71f8852b43403b56ce33f70472e0ee87510a20acf4f0a",
+            "sha256": "8f6c9c2f4ce72a862aa71f8852b43403b56ce33f70472e0ee87510a20acf4f0a",
+            "path": "support/8f6c9c2f4ce7-render-wall.py",
+            "bytes": 2858,
+            "title": "render-wall",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_584c518951b08191844090dca4b5039a",
+                "file_id": "file_0000000099e481fd8d103eaf6ade3b70",
+                "library_path": "/32-chads-on-a-wall-handoff.tar",
+                "created_at": "2026-12-15T04:26:01.400480+00:00",
+                "modified_at": "2026-12-15T04:26:01.400480+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_584c518951b08191844090dca4b5039a&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-on-a-wall-handoff.tar",
+                "member": "32-chads-on-a-wall-handoff/artwork/32-chads-on-a-wall/render-wall.py",
+                "original_name": "32-chads-on-a-wall-handoff/artwork/32-chads-on-a-wall/render-wall.py"
+              },
+              {
+                "type": "library",
+                "library_file_id": "libfile_2884db294ac8819186ebaa903b0f0cce",
+                "file_id": "file_00000000beec81fd810e5e686cf58422",
+                "library_path": "/32-chads-on-a-wall-repo-kit.zip",
+                "created_at": "2026-12-15T04:21:38.358501+00:00",
+                "modified_at": "2026-12-15T04:21:38.358501+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_2884db294ac8819186ebaa903b0f0cce&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-on-a-wall-repo-kit.zip",
+                "member": "artwork/32-chads-on-a-wall/render-wall.py",
+                "original_name": "artwork/32-chads-on-a-wall/render-wall.py"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/952d51fd9119-one-fairytale-x-thread.md",
+      "sha256": "952d51fd911915c640be167ac5f37f380b26e09fee9bb896453adb0a288e72e5",
+      "bytes": 1091,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/952d51fd9119-one-fairytale-x-thread.md",
+          "original_metadata": {
+            "id": "sha256:952d51fd911915c640be167ac5f37f380b26e09fee9bb896453adb0a288e72e5",
+            "sha256": "952d51fd911915c640be167ac5f37f380b26e09fee9bb896453adb0a288e72e5",
+            "path": "support/952d51fd9119-one-fairytale-x-thread.md",
+            "bytes": 1091,
+            "title": "one-fairytale-x-thread",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_3518204d8cfc819193ad3910b474bdb8",
+                "file_id": "file_000000009b8481fda3dae0104544e40d",
+                "library_path": "/one-fairytale-x-thread.md",
+                "created_at": "2026-12-15T05:14:02.998481+00:00",
+                "modified_at": "2026-12-15T05:14:02.998481+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_3518204d8cfc819193ad3910b474bdb8&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "original_name": "one-fairytale-x-thread.md"
+              },
+              {
+                "type": "library",
+                "library_file_id": "libfile_b856dd62b2308191bacca18efa7fe500",
+                "file_id": "file_00000000eba882a7928dd7de71a93186",
+                "library_path": "/one-fairytale-publication-handoff.tar",
+                "created_at": "2026-12-15T05:16:30.433059+00:00",
+                "modified_at": "2026-12-15T05:16:30.433059+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_b856dd62b2308191bacca18efa7fe500&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "one-fairytale-publication-handoff.tar",
+                "member": "one-fairytale-publication-handoff/social/one-fairytale-x-thread.md",
+                "original_name": "one-fairytale-publication-handoff/social/one-fairytale-x-thread.md"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/9769ab6956a1-00_preregistration.md",
+      "sha256": "9769ab6956a1472bba9a9a023eabc16f106f959703099214fff647adc1eeb1ec",
+      "bytes": 1282,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/9769ab6956a1-00_preregistration.md",
+          "original_metadata": {
+            "id": "sha256:9769ab6956a1472bba9a9a023eabc16f106f959703099214fff647adc1eeb1ec",
+            "sha256": "9769ab6956a1472bba9a9a023eabc16f106f959703099214fff647adc1eeb1ec",
+            "path": "support/9769ab6956a1-00_preregistration.md",
+            "bytes": 1282,
+            "title": "00_PREREGISTRATION",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": null,
+            "sources": [
+              {
+                "type": "github",
+                "repository": "roadshowpractice/mimesis",
+                "repo_path": "docs/cases/ldc-car-two-scenes/00_PREREGISTRATION.md",
+                "git_blob_sha": "41ab6cc4f80b02ea518beb1ed3feae4b27dd8a6f",
+                "url": "https://github.com/roadshowpractice/mimesis/blob/HEAD/docs/cases/ldc-car-two-scenes/00_PREREGISTRATION.md",
+                "created_at": null,
+                "original_name": "docs/cases/ldc-car-two-scenes/00_PREREGISTRATION.md"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/aac3f559445d-dejavuserif-bold.ttf",
+      "sha256": "aac3f559445d23f0f567a243f91f3f6ad6cb4b5cafa1521a3479fffe0637f0bd",
+      "bytes": 356668,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/aac3f559445d-dejavuserif-bold.ttf",
+          "original_metadata": {
+            "id": "sha256:aac3f559445d23f0f567a243f91f3f6ad6cb4b5cafa1521a3479fffe0637f0bd",
+            "sha256": "aac3f559445d23f0f567a243f91f3f6ad6cb4b5cafa1521a3479fffe0637f0bd",
+            "path": "support/aac3f559445d-dejavuserif-bold.ttf",
+            "bytes": 356668,
+            "title": "DejaVuSerif-Bold",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_584c518951b08191844090dca4b5039a",
+                "file_id": "file_0000000099e481fd8d103eaf6ade3b70",
+                "library_path": "/32-chads-on-a-wall-handoff.tar",
+                "created_at": "2026-12-15T04:26:01.400480+00:00",
+                "modified_at": "2026-12-15T04:26:01.400480+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_584c518951b08191844090dca4b5039a&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-on-a-wall-handoff.tar",
+                "member": "32-chads-on-a-wall-handoff/fonts/DejaVuSerif-Bold.ttf",
+                "original_name": "32-chads-on-a-wall-handoff/fonts/DejaVuSerif-Bold.ttf"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/aaebccdd5923-start-here.md",
+      "sha256": "aaebccdd59234dcef1908be5950ee44202ddd75f50e213e819fabf42c4fa0364",
+      "bytes": 2472,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/aaebccdd5923-start-here.md",
+          "original_metadata": {
+            "id": "sha256:aaebccdd59234dcef1908be5950ee44202ddd75f50e213e819fabf42c4fa0364",
+            "sha256": "aaebccdd59234dcef1908be5950ee44202ddd75f50e213e819fabf42c4fa0364",
+            "path": "support/aaebccdd5923-start-here.md",
+            "bytes": 2472,
+            "title": "START-HERE",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_584c518951b08191844090dca4b5039a",
+                "file_id": "file_0000000099e481fd8d103eaf6ade3b70",
+                "library_path": "/32-chads-on-a-wall-handoff.tar",
+                "created_at": "2026-12-15T04:26:01.400480+00:00",
+                "modified_at": "2026-12-15T04:26:01.400480+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_584c518951b08191844090dca4b5039a&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-on-a-wall-handoff.tar",
+                "member": "32-chads-on-a-wall-handoff/START-HERE.md",
+                "original_name": "32-chads-on-a-wall-handoff/START-HERE.md"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/ae8bfcb2da50-ldc-publishing-handoff.md",
+      "sha256": "ae8bfcb2da5024ef487b0545bcae7e502ba4de6d4463d1f224dae5a30604c51f",
+      "bytes": 8367,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/ae8bfcb2da50-ldc-publishing-handoff.md",
+          "original_metadata": {
+            "id": "sha256:ae8bfcb2da5024ef487b0545bcae7e502ba4de6d4463d1f224dae5a30604c51f",
+            "sha256": "ae8bfcb2da5024ef487b0545bcae7e502ba4de6d4463d1f224dae5a30604c51f",
+            "path": "support/ae8bfcb2da50-ldc-publishing-handoff.md",
+            "bytes": 8367,
+            "title": "ldc-publishing-handoff",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": null,
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_fa3cf185b80481918a1da741419ce6d6",
+                "file_id": "file_00000000af3c82a7ac3617c68b69e1c6",
+                "library_path": "/ldc-publishing-handoff.md",
+                "created_at": "2026-12-14T01:09:51.532447+00:00",
+                "modified_at": "2026-12-14T01:09:51.532447+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_fa3cf185b80481918a1da741419ce6d6&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "original_name": "ldc-publishing-handoff.md"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/afbf69cdd52f-ldc-evidence-ledger.jsonl",
+      "sha256": "afbf69cdd52f4985ad34257114562875291187ee512fb89ef4108c0a95abca12",
+      "bytes": 859701,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/afbf69cdd52f-ldc-evidence-ledger.jsonl",
+          "original_metadata": {
+            "id": "sha256:afbf69cdd52f4985ad34257114562875291187ee512fb89ef4108c0a95abca12",
+            "sha256": "afbf69cdd52f4985ad34257114562875291187ee512fb89ef4108c0a95abca12",
+            "path": "support/afbf69cdd52f-ldc-evidence-ledger.jsonl",
+            "bytes": 859701,
+            "title": "ldc-evidence-ledger",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": null,
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_514a36519b588191b1dd57a1a2d18a77",
+                "file_id": "file_00000000283081f6b03e33fcef3548fb",
+                "library_path": "/ldc-evidence-ledger.jsonl",
+                "created_at": "2026-12-12T20:48:39.449564+00:00",
+                "modified_at": "2026-12-12T21:10:01.118128+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_514a36519b588191b1dd57a1a2d18a77&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "original_name": "ldc-evidence-ledger.jsonl"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/b8b4d3690eba-readme.md",
+      "sha256": "b8b4d3690ebad031bb1245bd3a7859b52e7a3b42f045e9b45e804e0d030105ad",
+      "bytes": 758,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/b8b4d3690eba-readme.md",
+          "original_metadata": {
+            "id": "sha256:b8b4d3690ebad031bb1245bd3a7859b52e7a3b42f045e9b45e804e0d030105ad",
+            "sha256": "b8b4d3690ebad031bb1245bd3a7859b52e7a3b42f045e9b45e804e0d030105ad",
+            "path": "support/b8b4d3690eba-readme.md",
+            "bytes": 758,
+            "title": "README",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": null,
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_4235e43542748191886f526a04301d23",
+                "file_id": "file_00000000e25081fda0d75f54d7f9cf73",
+                "library_path": "/32-chads-transcript-review-kit.tar",
+                "created_at": "2026-12-15T04:30:01.301498+00:00",
+                "modified_at": "2026-12-15T04:30:01.301498+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_4235e43542748191886f526a04301d23&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-transcript-review-kit.tar",
+                "member": "transcript-review-kit/README.md",
+                "original_name": "transcript-review-kit/README.md"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/bd4452dc179c-check-public-dates.py",
+      "sha256": "bd4452dc179c25409c875ffaeefe3e4a3712ddaec7596ea5f38e750163cea3fa",
+      "bytes": 1213,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/bd4452dc179c-check-public-dates.py",
+          "original_metadata": {
+            "id": "sha256:bd4452dc179c25409c875ffaeefe3e4a3712ddaec7596ea5f38e750163cea3fa",
+            "sha256": "bd4452dc179c25409c875ffaeefe3e4a3712ddaec7596ea5f38e750163cea3fa",
+            "path": "support/bd4452dc179c-check-public-dates.py",
+            "bytes": 1213,
+            "title": "check-public-dates",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_584c518951b08191844090dca4b5039a",
+                "file_id": "file_0000000099e481fd8d103eaf6ade3b70",
+                "library_path": "/32-chads-on-a-wall-handoff.tar",
+                "created_at": "2026-12-15T04:26:01.400480+00:00",
+                "modified_at": "2026-12-15T04:26:01.400480+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_584c518951b08191844090dca4b5039a&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-on-a-wall-handoff.tar",
+                "member": "32-chads-on-a-wall-handoff/artwork/32-chads-on-a-wall/check-public-dates.py",
+                "original_name": "32-chads-on-a-wall-handoff/artwork/32-chads-on-a-wall/check-public-dates.py"
+              },
+              {
+                "type": "library",
+                "library_file_id": "libfile_2884db294ac8819186ebaa903b0f0cce",
+                "file_id": "file_00000000beec81fd810e5e686cf58422",
+                "library_path": "/32-chads-on-a-wall-repo-kit.zip",
+                "created_at": "2026-12-15T04:21:38.358501+00:00",
+                "modified_at": "2026-12-15T04:21:38.358501+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_2884db294ac8819186ebaa903b0f0cce&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-on-a-wall-repo-kit.zip",
+                "member": "artwork/32-chads-on-a-wall/check-public-dates.py",
+                "original_name": "artwork/32-chads-on-a-wall/check-public-dates.py"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/bd86880bbb07-frame-index.csv",
+      "sha256": "bd86880bbb0785c2b5f3dc629c0d578e18b4ab035f1060771701977260f058b8",
+      "bytes": 71699,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/bd86880bbb07-frame-index.csv",
+          "original_metadata": {
+            "id": "sha256:bd86880bbb0785c2b5f3dc629c0d578e18b4ab035f1060771701977260f058b8",
+            "sha256": "bd86880bbb0785c2b5f3dc629c0d578e18b4ab035f1060771701977260f058b8",
+            "path": "support/bd86880bbb07-frame-index.csv",
+            "bytes": 71699,
+            "title": "frame-index",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": null,
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_2ab43e37b74881919e8e97abb8c8eefb",
+                "file_id": "file_00000000a52882a7a6a424f0b199b1c1",
+                "library_path": "/ldc-midpoint-stills.zip",
+                "created_at": "2026-12-15T22:50:07.389610+00:00",
+                "modified_at": "2026-12-15T22:50:29.031113+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_2ab43e37b74881919e8e97abb8c8eefb&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "ldc-midpoint-stills.zip",
+                "member": "frame-index.csv",
+                "original_name": "frame-index.csv"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/cdc5529617f8-readme.md",
+      "sha256": "cdc5529617f84e27731fb9c5143c90a32bdfee26ebf5b9ea70dfa1f8be65e07f",
+      "bytes": 1133,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/cdc5529617f8-readme.md",
+          "original_metadata": {
+            "id": "sha256:cdc5529617f84e27731fb9c5143c90a32bdfee26ebf5b9ea70dfa1f8be65e07f",
+            "sha256": "cdc5529617f84e27731fb9c5143c90a32bdfee26ebf5b9ea70dfa1f8be65e07f",
+            "path": "support/cdc5529617f8-readme.md",
+            "bytes": 1133,
+            "title": "README",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": null,
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_370a4a9839f08191ac404202c31232fd",
+                "file_id": "file_00000000ea9481fd8a430b1f35c9b326",
+                "library_path": "/perl72-dec14-cards.tar",
+                "created_at": "2026-12-15T06:25:12.978090+00:00",
+                "modified_at": "2026-12-15T06:25:12.978090+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_370a4a9839f08191ac404202c31232fd&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "perl72-dec14-cards.tar",
+                "member": "perl72-dec14-cards/README.md",
+                "original_name": "perl72-dec14-cards/README.md"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/ce182f348d07-channel-page-1-ids.txt",
+      "sha256": "ce182f348d07b2ef4e771f71407c7b89e7646c8496f3251f34a8a8f369d382c9",
+      "bytes": 576,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/ce182f348d07-channel-page-1-ids.txt",
+          "original_metadata": {
+            "id": "sha256:ce182f348d07b2ef4e771f71407c7b89e7646c8496f3251f34a8a8f369d382c9",
+            "sha256": "ce182f348d07b2ef4e771f71407c7b89e7646c8496f3251f34a8a8f369d382c9",
+            "path": "support/ce182f348d07-channel-page-1-ids.txt",
+            "bytes": 576,
+            "title": "channel-page-1-ids",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_584c518951b08191844090dca4b5039a",
+                "file_id": "file_0000000099e481fd8d103eaf6ade3b70",
+                "library_path": "/32-chads-on-a-wall-handoff.tar",
+                "created_at": "2026-12-15T04:26:01.400480+00:00",
+                "modified_at": "2026-12-15T04:26:01.400480+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_584c518951b08191844090dca4b5039a&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-on-a-wall-handoff.tar",
+                "member": "32-chads-on-a-wall-handoff/provenance/channel-page-1-ids.txt",
+                "original_name": "32-chads-on-a-wall-handoff/provenance/channel-page-1-ids.txt"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/d2de6fe4e77a-baby-boner-video-recheck.md",
+      "sha256": "d2de6fe4e77a3f6d4e36856b9f5bcfc9a21436cac8addb660718cb89e68ff24b",
+      "bytes": 5198,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/d2de6fe4e77a-baby-boner-video-recheck.md",
+          "original_metadata": {
+            "id": "sha256:d2de6fe4e77a3f6d4e36856b9f5bcfc9a21436cac8addb660718cb89e68ff24b",
+            "sha256": "d2de6fe4e77a3f6d4e36856b9f5bcfc9a21436cac8addb660718cb89e68ff24b",
+            "path": "support/d2de6fe4e77a-baby-boner-video-recheck.md",
+            "bytes": 5198,
+            "title": "baby-boner-video-recheck",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": "forensic-paper",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_b8269b63fc5c8191bdee1ea35ecb3d85",
+                "file_id": "file_0000000029b881fdb3b2b5b39db6cd53",
+                "library_path": "/baby-boner-video-recheck.md",
+                "created_at": "2026-12-14T01:28:44.048548+00:00",
+                "modified_at": "2026-12-14T01:28:44.048548+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_b8269b63fc5c8191bdee1ea35ecb3d85&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "original_name": "baby-boner-video-recheck.md"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/d3aef6015ca2-readme.md",
+      "sha256": "d3aef6015ca2afda711dc709c66570bb07e4932c7fb99f0bdc195b27ae43af41",
+      "bytes": 1127,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/d3aef6015ca2-readme.md",
+          "original_metadata": {
+            "id": "sha256:d3aef6015ca2afda711dc709c66570bb07e4932c7fb99f0bdc195b27ae43af41",
+            "sha256": "d3aef6015ca2afda711dc709c66570bb07e4932c7fb99f0bdc195b27ae43af41",
+            "path": "support/d3aef6015ca2-readme.md",
+            "bytes": 1127,
+            "title": "README",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": null,
+            "sources": [
+              {
+                "type": "github",
+                "repository": "roadshowpractice/mimesis",
+                "repo_path": "docs/cases/ldc-car-two-scenes/README.md",
+                "git_blob_sha": "409a152fb2d894e26cbef53f06d9d63b8cc3bb47",
+                "url": "https://github.com/roadshowpractice/mimesis/blob/HEAD/docs/cases/ldc-car-two-scenes/README.md",
+                "created_at": null,
+                "original_name": "docs/cases/ldc-car-two-scenes/README.md"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/d721f4da7dbb-evidence-crop-ledger.json",
+      "sha256": "d721f4da7dbb0581b02e7130fbbcf023bd59aadd4fc1733e3e66efe0094da44d",
+      "bytes": 7802,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/d721f4da7dbb-evidence-crop-ledger.json",
+          "original_metadata": {
+            "id": "sha256:d721f4da7dbb0581b02e7130fbbcf023bd59aadd4fc1733e3e66efe0094da44d",
+            "sha256": "d721f4da7dbb0581b02e7130fbbcf023bd59aadd4fc1733e3e66efe0094da44d",
+            "path": "support/d721f4da7dbb-evidence-crop-ledger.json",
+            "bytes": 7802,
+            "title": "evidence-crop-ledger",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": null,
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_1a954b0019808191a1f0b5f69c963baf",
+                "file_id": "file_00000000791082a79a8eca52385d4d26",
+                "library_path": "/evidence-crop-ledger.json",
+                "created_at": "2026-12-16T18:25:44.864714+00:00",
+                "modified_at": "2026-12-16T18:25:44.864714+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_1a954b0019808191a1f0b5f69c963baf&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "original_name": "evidence-crop-ledger.json"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/d7eb812c5e35-posts.md",
+      "sha256": "d7eb812c5e3596ed67f55680ec59c4086ef0972557e4324d571b0c3e5a4a7b3c",
+      "bytes": 2299,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/d7eb812c5e35-posts.md",
+          "original_metadata": {
+            "id": "sha256:d7eb812c5e3596ed67f55680ec59c4086ef0972557e4324d571b0c3e5a4a7b3c",
+            "sha256": "d7eb812c5e3596ed67f55680ec59c4086ef0972557e4324d571b0c3e5a4a7b3c",
+            "path": "support/d7eb812c5e35-posts.md",
+            "bytes": 2299,
+            "title": "POSTS",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": null,
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_370a4a9839f08191ac404202c31232fd",
+                "file_id": "file_00000000ea9481fd8a430b1f35c9b326",
+                "library_path": "/perl72-dec14-cards.tar",
+                "created_at": "2026-12-15T06:25:12.978090+00:00",
+                "modified_at": "2026-12-15T06:25:12.978090+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_370a4a9839f08191ac404202c31232fd&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "perl72-dec14-cards.tar",
+                "member": "perl72-dec14-cards/POSTS.md",
+                "original_name": "perl72-dec14-cards/POSTS.md"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/d94e923d479c-normalize-32-chads.py",
+      "sha256": "d94e923d479ce70fe1b64c3bca2c53f49ff0a872a64ca97c8fcd8453234031ec",
+      "bytes": 5904,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/d94e923d479c-normalize-32-chads.py",
+          "original_metadata": {
+            "id": "sha256:d94e923d479ce70fe1b64c3bca2c53f49ff0a872a64ca97c8fcd8453234031ec",
+            "sha256": "d94e923d479ce70fe1b64c3bca2c53f49ff0a872a64ca97c8fcd8453234031ec",
+            "path": "support/d94e923d479c-normalize-32-chads.py",
+            "bytes": 5904,
+            "title": "normalize-32-chads",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": null,
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_4235e43542748191886f526a04301d23",
+                "file_id": "file_00000000e25081fda0d75f54d7f9cf73",
+                "library_path": "/32-chads-transcript-review-kit.tar",
+                "created_at": "2026-12-15T04:30:01.301498+00:00",
+                "modified_at": "2026-12-15T04:30:01.301498+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_4235e43542748191886f526a04301d23&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-transcript-review-kit.tar",
+                "member": "transcript-review-kit/normalize-32-chads.py",
+                "original_name": "transcript-review-kit/normalize-32-chads.py"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/e695af2399ab-one-fairytale-in-32-parts.json",
+      "sha256": "e695af2399abde1702e7f168ba05df7272ba899a42bfc7291af483225554b220",
+      "bytes": 16418,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/e695af2399ab-one-fairytale-in-32-parts.json",
+          "original_metadata": {
+            "id": "sha256:e695af2399abde1702e7f168ba05df7272ba899a42bfc7291af483225554b220",
+            "sha256": "e695af2399abde1702e7f168ba05df7272ba899a42bfc7291af483225554b220",
+            "path": "support/e695af2399ab-one-fairytale-in-32-parts.json",
+            "bytes": 16418,
+            "title": "one-fairytale-in-32-parts",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_b856dd62b2308191bacca18efa7fe500",
+                "file_id": "file_00000000eba882a7928dd7de71a93186",
+                "library_path": "/one-fairytale-publication-handoff.tar",
+                "created_at": "2026-12-15T05:16:30.433059+00:00",
+                "modified_at": "2026-12-15T05:16:30.433059+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_b856dd62b2308191bacca18efa7fe500&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "one-fairytale-publication-handoff.tar",
+                "member": "one-fairytale-publication-handoff/review/one-fairytale-in-32-parts.json",
+                "original_name": "one-fairytale-publication-handoff/review/one-fairytale-in-32-parts.json"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/ee12be8fcf3c-sha256sums",
+      "sha256": "ee12be8fcf3c567712677c913ce1bd1d9f53619efd7e6d1ec3e0fe415c21bb4e",
+      "bytes": 12257,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/ee12be8fcf3c-sha256sums",
+          "original_metadata": {
+            "id": "sha256:ee12be8fcf3c567712677c913ce1bd1d9f53619efd7e6d1ec3e0fe415c21bb4e",
+            "sha256": "ee12be8fcf3c567712677c913ce1bd1d9f53619efd7e6d1ec3e0fe415c21bb4e",
+            "path": "support/ee12be8fcf3c-sha256sums",
+            "bytes": 12257,
+            "title": "SHA256SUMS",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_584c518951b08191844090dca4b5039a",
+                "file_id": "file_0000000099e481fd8d103eaf6ade3b70",
+                "library_path": "/32-chads-on-a-wall-handoff.tar",
+                "created_at": "2026-12-15T04:26:01.400480+00:00",
+                "modified_at": "2026-12-15T04:26:01.400480+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_584c518951b08191844090dca4b5039a&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-on-a-wall-handoff.tar",
+                "member": "32-chads-on-a-wall-handoff/SHA256SUMS",
+                "original_name": "32-chads-on-a-wall-handoff/SHA256SUMS"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/f387f616f5c6-sha256sums",
+      "sha256": "f387f616f5c68e432cbb52b0c5b9d3076f4886ac3c61fd53c3db08a39e499164",
+      "bytes": 611,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/f387f616f5c6-sha256sums",
+          "original_metadata": {
+            "id": "sha256:f387f616f5c68e432cbb52b0c5b9d3076f4886ac3c61fd53c3db08a39e499164",
+            "sha256": "f387f616f5c68e432cbb52b0c5b9d3076f4886ac3c61fd53c3db08a39e499164",
+            "path": "support/f387f616f5c6-sha256sums",
+            "bytes": 611,
+            "title": "SHA256SUMS",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_b856dd62b2308191bacca18efa7fe500",
+                "file_id": "file_00000000eba882a7928dd7de71a93186",
+                "library_path": "/one-fairytale-publication-handoff.tar",
+                "created_at": "2026-12-15T05:16:30.433059+00:00",
+                "modified_at": "2026-12-15T05:16:30.433059+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_b856dd62b2308191bacca18efa7fe500&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "one-fairytale-publication-handoff.tar",
+                "member": "one-fairytale-publication-handoff/SHA256SUMS",
+                "original_name": "one-fairytale-publication-handoff/SHA256SUMS"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/f691ad028a56-result.json",
+      "sha256": "f691ad028a5694ca5ff333ee6bbe1a65e8324bdcb1b358ec182e0a7c5b42bdec",
+      "bytes": 4669,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/f691ad028a56-result.json",
+          "original_metadata": {
+            "id": "sha256:f691ad028a5694ca5ff333ee6bbe1a65e8324bdcb1b358ec182e0a7c5b42bdec",
+            "sha256": "f691ad028a5694ca5ff333ee6bbe1a65e8324bdcb1b358ec182e0a7c5b42bdec",
+            "path": "support/f691ad028a56-result.json",
+            "bytes": 4669,
+            "title": "result",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": null,
+            "sources": [
+              {
+                "type": "github",
+                "repository": "roadshowpractice/mimesis",
+                "repo_path": "docs/cases/ldc-car-two-scenes/result.json",
+                "git_blob_sha": "c0b66aac7902e6a315a075f61297792aa8989aa2",
+                "url": "https://github.com/roadshowpractice/mimesis/blob/HEAD/docs/cases/ldc-car-two-scenes/result.json",
+                "created_at": null,
+                "original_name": "docs/cases/ldc-car-two-scenes/result.json"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/f9f638a79fd0-sha256sums",
+      "sha256": "f9f638a79fd08f8d7832919fc89022ff501b32109c84b872e1bd6e03dc47b1b9",
+      "bytes": 699,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/f9f638a79fd0-sha256sums",
+          "original_metadata": {
+            "id": "sha256:f9f638a79fd08f8d7832919fc89022ff501b32109c84b872e1bd6e03dc47b1b9",
+            "sha256": "f9f638a79fd08f8d7832919fc89022ff501b32109c84b872e1bd6e03dc47b1b9",
+            "path": "support/f9f638a79fd0-sha256sums",
+            "bytes": 699,
+            "title": "SHA256SUMS",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": null,
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_370a4a9839f08191ac404202c31232fd",
+                "file_id": "file_00000000ea9481fd8a430b1f35c9b326",
+                "library_path": "/perl72-dec14-cards.tar",
+                "created_at": "2026-12-15T06:25:12.978090+00:00",
+                "modified_at": "2026-12-15T06:25:12.978090+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_370a4a9839f08191ac404202c31232fd&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "perl72-dec14-cards.tar",
+                "member": "perl72-dec14-cards/SHA256SUMS",
+                "original_name": "perl72-dec14-cards/SHA256SUMS"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    },
+    {
+      "path": "creative/support/fa247f05acc6-select-burst.py",
+      "sha256": "fa247f05acc69932fc4baf6792552162bb70aa7a6b1c65ecc229d135f5ec7f75",
+      "bytes": 1599,
+      "classification": "supporting_record",
+      "sources": [
+        {
+          "archive": "ldc-creative-assets-2026-12-16.tar.gz",
+          "member": "ldc-creative-assets/support/fa247f05acc6-select-burst.py",
+          "original_metadata": {
+            "id": "sha256:fa247f05acc69932fc4baf6792552162bb70aa7a6b1c65ecc229d135f5ec7f75",
+            "sha256": "fa247f05acc69932fc4baf6792552162bb70aa7a6b1c65ecc229d135f5ec7f75",
+            "path": "support/fa247f05acc6-select-burst.py",
+            "bytes": 1599,
+            "title": "select-burst",
+            "category": "support",
+            "provenance_class": "supporting_record",
+            "style": "crimson-archive",
+            "sources": [
+              {
+                "type": "library",
+                "library_file_id": "libfile_584c518951b08191844090dca4b5039a",
+                "file_id": "file_0000000099e481fd8d103eaf6ade3b70",
+                "library_path": "/32-chads-on-a-wall-handoff.tar",
+                "created_at": "2026-12-15T04:26:01.400480+00:00",
+                "modified_at": "2026-12-15T04:26:01.400480+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_584c518951b08191844090dca4b5039a&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-on-a-wall-handoff.tar",
+                "member": "32-chads-on-a-wall-handoff/artwork/32-chads-on-a-wall/select-burst.py",
+                "original_name": "32-chads-on-a-wall-handoff/artwork/32-chads-on-a-wall/select-burst.py"
+              },
+              {
+                "type": "library",
+                "library_file_id": "libfile_2884db294ac8819186ebaa903b0f0cce",
+                "file_id": "file_00000000beec81fd810e5e686cf58422",
+                "library_path": "/32-chads-on-a-wall-repo-kit.zip",
+                "created_at": "2026-12-15T04:21:38.358501+00:00",
+                "modified_at": "2026-12-15T04:21:38.358501+00:00",
+                "model_generated_metadata": true,
+                "url": "https://chatgpt.com/library?file_id=libfile_2884db294ac8819186ebaa903b0f0cce&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+                "container": "32-chads-on-a-wall-repo-kit.zip",
+                "member": "artwork/32-chads-on-a-wall/select-burst.py",
+                "original_name": "artwork/32-chads-on-a-wall/select-burst.py"
+              }
+            ],
+            "prompt_path": null,
+            "parent_sha256": null
+          }
+        }
+      ]
+    }
+  ]
+}

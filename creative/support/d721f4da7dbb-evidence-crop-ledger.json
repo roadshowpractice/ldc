@@ -1,0 +1,253 @@
+{
+  "purpose": "Document observable channel publication, not verify identity or control of the channel. Capture dates from filenames are not independently authenticated.",
+  "render": "Static screenshot crop, uniformly scaled with Lanczos, black padding 1920x1080, hard cuts, no audio, filters, generated visuals or fabricated motion. MP4 encoding is a derivative, not a forensic original.",
+  "sources": [
+    {
+      "source": "Screenshot_2026-12-11_23-29-41.png",
+      "sha256": "ae83f0e9e8166891f0cb5f98537588c153f6147f5246c1ec14a7e2a8909b89ee",
+      "dimensions": [
+        1366,
+        768
+      ],
+      "disposition": "Sequenced",
+      "crop_ltrb": [
+        12,
+        167,
+        962,
+        709
+      ],
+      "scaled_size": [
+        1893,
+        1080
+      ],
+      "canvas_offset": [
+        13,
+        0
+      ],
+      "derivative": "01-Screenshot_2026-12-11_23-29-41.png",
+      "derivative_sha256": "ca9b6a82185746089249cff0885236289fdc7735038d3880b21f14cf99a7db54",
+      "start_seconds": 0,
+      "end_seconds": 18,
+      "note": "YouTube watch page \u2014 title, channel, description",
+      "visible_url": "https://www.youtube.com/watch?v=_wlAQgeFpc"
+    },
+    {
+      "source": "Screenshot_2026-12-11_23-35-06.png",
+      "sha256": "751b56439b57868993870c6d23712b81d100b776eb0d08786c46a0c2a34fce77",
+      "dimensions": [
+        1366,
+        768
+      ],
+      "disposition": "Retained, not sequenced",
+      "note": "Separate Wikipedia film article; no channel-control connection shown."
+    },
+    {
+      "source": "Screenshot_2026-12-12_12-50-46.png",
+      "sha256": "52f7e5d53ab4d46ce7099993b791b4e7dfd3a63a42eec3e992602a8062e9695e",
+      "dimensions": [
+        1366,
+        768
+      ],
+      "disposition": "Retained, not sequenced",
+      "note": "Separate Vice article screenshot, caption attributes photograph to Ballard; does not connect him to the channel. Original retained separately, not used as visual association."
+    },
+    {
+      "source": "Screenshot_2026-12-12_17-43-51.png",
+      "sha256": "ece6fb043237af3c9e1765afc22d345eeeb24eea6964813e8108b4f20253a85f",
+      "dimensions": [
+        1366,
+        768
+      ],
+      "disposition": "Retained, not sequenced",
+      "note": "Research workspace screenshot, not evidence of channel control."
+    },
+    {
+      "source": "Screenshot_2026-12-13_12-23-24.png",
+      "sha256": "755c1ebff78bf91b3c6ebf5daf84e5180eec6caebb918525dfea9f477d8ca83a",
+      "dimensions": [
+        1366,
+        768
+      ],
+      "disposition": "Sequenced",
+      "crop_ltrb": [
+        371,
+        207,
+        931,
+        697
+      ],
+      "scaled_size": [
+        1234,
+        1080
+      ],
+      "canvas_offset": [
+        343,
+        0
+      ],
+      "derivative": "02-Screenshot_2026-12-13_12-23-24.png",
+      "derivative_sha256": "525bb114bcdd1b855548db95ad483eb559be8f7fb57a5f2451943f8fabcb0537",
+      "start_seconds": 18,
+      "end_seconds": 36,
+      "note": "Channel description and displayed name",
+      "visible_url": "https://www.youtube.com/@LatterDayChad"
+    },
+    {
+      "source": "Screenshot_2026-12-13_12-24-43.png",
+      "sha256": "da3cb73b12213164a7c17b8698af3e4ab6fe1d78957fcb94a1bc8862e8480802",
+      "dimensions": [
+        1366,
+        768
+      ],
+      "disposition": "Sequenced",
+      "crop_ltrb": [
+        371,
+        207,
+        931,
+        697
+      ],
+      "scaled_size": [
+        1234,
+        1080
+      ],
+      "canvas_offset": [
+        343,
+        0
+      ],
+      "derivative": "03-Screenshot_2026-12-13_12-24-43.png",
+      "derivative_sha256": "289ab41b95527f13a31e6f65a2b51cc55fd24b5f971f78acf23e91d512cebbab",
+      "start_seconds": 36,
+      "end_seconds": 48,
+      "note": "Channel more-info panel: handle, join date, counts",
+      "visible_url": "https://www.youtube.com/@LatterDayChad"
+    },
+    {
+      "source": "Screenshot_2026-12-13_12-25-38.webp",
+      "sha256": "99d73bf20244e1fe1de3b43f8bfdabe8916f762d6931463f9ab580dc64591c93",
+      "dimensions": [
+        1366,
+        768
+      ],
+      "disposition": "Sequenced",
+      "crop_ltrb": [
+        150,
+        321,
+        1205,
+        709
+      ],
+      "scaled_size": [
+        1920,
+        706
+      ],
+      "canvas_offset": [
+        0,
+        187
+      ],
+      "derivative": "04-Screenshot_2026-12-13_12-25-38.png",
+      "derivative_sha256": "0044ecba54e22adab9b0b1ab8742677e0a3a9f0cd3e489f2fb57acd5a810b88c",
+      "start_seconds": 48,
+      "end_seconds": 60,
+      "note": "Shorts grid, five displayed entries",
+      "visible_url": "https://www.youtube.com/@LatterDayChad/shorts"
+    },
+    {
+      "source": "Screenshot_2026-12-13_12-39-39.webp",
+      "sha256": "1f4500017891987a62da86287f92323c6dadc8e03f13b39ba40922a5ef9dfd1c",
+      "dimensions": [
+        1366,
+        768
+      ],
+      "disposition": "Sequenced",
+      "crop_ltrb": [
+        150,
+        329,
+        1205,
+        713
+      ],
+      "scaled_size": [
+        1920,
+        699
+      ],
+      "canvas_offset": [
+        0,
+        190
+      ],
+      "derivative": "05-Screenshot_2026-12-13_12-39-39.png",
+      "derivative_sha256": "4fb396b4fe43844cfb8999f3ed4376c1c17c01777f0db724e80592c5b58c955b",
+      "start_seconds": 60,
+      "end_seconds": 72,
+      "note": "Shorts grid, five displayed entries",
+      "visible_url": "https://www.youtube.com/@LatterDayChad/shorts"
+    },
+    {
+      "source": "Screenshot_2026-12-13_12-40-34.webp",
+      "sha256": "6166a4ce46ddce3e3e67424a2d0186f86cd81c822d1d05e8ac5127831776eec8",
+      "dimensions": [
+        1366,
+        768
+      ],
+      "disposition": "Sequenced",
+      "crop_ltrb": [
+        150,
+        350,
+        1205,
+        718
+      ],
+      "scaled_size": [
+        1920,
+        670
+      ],
+      "canvas_offset": [
+        0,
+        205
+      ],
+      "derivative": "06-Screenshot_2026-12-13_12-40-34.png",
+      "derivative_sha256": "e35066580c38f8e4bd71eeaa6115e38a25b092331fc1d271d6531d4180a8abd3",
+      "start_seconds": 72,
+      "end_seconds": 84,
+      "note": "Shorts grid, five displayed entries",
+      "visible_url": "https://www.youtube.com/@LatterDayChad/shorts"
+    },
+    {
+      "source": "Screenshot_2026-12-13_17-02-04.webp",
+      "sha256": "d4a784e7c84acf7ad2511c4ca02b31ab74d9610b159782d25eeedfd424fff419",
+      "dimensions": [
+        1366,
+        768
+      ],
+      "disposition": "Retained, not sequenced",
+      "note": "Facebook comment thread, not evidence of channel control."
+    },
+    {
+      "source": "Screenshot_2026-12-14_12-34-05.webp",
+      "sha256": "685b33c530e258ebc53043202d47988920247a0349f5f3f9d1e964ff27a33333",
+      "dimensions": [
+        1366,
+        768
+      ],
+      "disposition": "Retained, not sequenced",
+      "note": "Codex login screenshot: research workflow only."
+    },
+    {
+      "source": "Screenshot_2026-12-14_15-06-15.webp",
+      "sha256": "ae5045487a0f258475ad5947235212343f174d9ea6e49cd95df66fc860f90e14",
+      "dimensions": [
+        1366,
+        768
+      ],
+      "disposition": "Retained, not sequenced",
+      "note": "GitHub login screenshot includes a device code; preserve privately, omit from video."
+    }
+  ],
+  "sequence_note": "Ordered by capture filenames; order of posts or publication timestamps is not verified. Each Shorts row retains the visible left-to-right order and design; that pattern does not establish automation. The first screenshot continues below the selected crop; the last grid has some lower content obscured in the original.",
+  "local_mp4": {
+    "filename": "screenshot-evidence.mp4",
+    "sha256": "3e8c82b598d0308ba53eae9c664dfbf8686e8f825e256b479222bdd63292b1ea",
+    "duration_seconds": 84,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "fps": 30,
+    "codec": "H.264",
+    "audio": false
+  }
+}

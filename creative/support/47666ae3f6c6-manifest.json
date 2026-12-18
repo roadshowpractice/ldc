@@ -1,0 +1,87 @@
+[
+  {
+    "slug": "group-by-turns",
+    "title": "Group by Turns",
+    "published_pt": "10:01 p.m.",
+    "headline": [
+      "300 TURNS",
+      "1 SCENE"
+    ],
+    "url": "https://perl72.github.io/backfire-tracking/group-by-turns-2026-12-14.html",
+    "alt": "Red chrome promo card reading “300 turns, 1 scene.” A giant microphone sends audio waves through a single picture frame.",
+    "caption": "The camera stayed put. The conversation did 300 laps. One visual scene, 300 audio turns, and a published protocol to test which Shorts trace back to that recording.",
+    "file": "cards/group-by-turns.png",
+    "dimensions_px": [
+      1280,
+      720
+    ]
+  },
+  {
+    "slug": "one-fairytale-in-32-parts",
+    "title": "One Fairytale in 32 Parts",
+    "published_pt": "9:23 p.m.",
+    "headline": [
+      "32 SHORTS",
+      "ONE FAIRYTALE"
+    ],
+    "url": "https://perl72.github.io/backfire-tracking/one-fairytale-in-32-parts.html",
+    "alt": "Red chrome promo card reading “32 Shorts, one fairytale.” An open storybook launches a ribbon of glowing film frames.",
+    "caption": "Once upon a time, the upload queue lost its indoor voice. 32 Shorts in 39 minutes and 16 seconds, arranged in four acts with every original linked.",
+    "file": "cards/one-fairytale-in-32-parts.png",
+    "dimensions_px": [
+      1280,
+      720
+    ]
+  },
+  {
+    "slug": "the-scaffold-shouts",
+    "title": "The Scaffold Shouts",
+    "published_pt": "7:48 p.m.",
+    "headline": [
+      "37 SHORTS",
+      "SAME TEMPLATE"
+    ],
+    "url": "https://perl72.github.io/backfire-tracking/description-template-2026-12-14.html",
+    "alt": "Red chrome promo card reading “37 Shorts, same template.” A giant megaphone atop an industrial printing press blasts sheets of paper into the air.",
+    "caption": "The copy desk found Caps Lock and gave it a stadium tour. Thirty-seven Shorts share the same two description headings.",
+    "file": "cards/the-scaffold-shouts.png",
+    "dimensions_px": [
+      1280,
+      720
+    ]
+  },
+  {
+    "slug": "caviezel-vault",
+    "title": "Caviezel Vault: Prime Reels Herod Clip",
+    "published_pt": "5:03 p.m.",
+    "headline": [
+      "HEROD",
+      "HITS THE VAULT"
+    ],
+    "url": "https://perl72.github.io/backfire-tracking/caviezel-vault-prime-reels-2026-12-14.html",
+    "alt": "Red chrome promo card reading “Herod hits the vault.” A metal vault door opens to reveal a crowned film reel.",
+    "caption": "Herod brought 29 seconds of footage. The vault brought 69 output files. Apparently every king travels with an entourage.",
+    "file": "cards/caviezel-vault.png",
+    "dimensions_px": [
+      1280,
+      720
+    ]
+  },
+  {
+    "slug": "ldc-archive",
+    "title": "Latter Day Chad — The Archive",
+    "published_pt": "4:22 p.m.",
+    "headline": [
+      "THE ARCHIVE",
+      "HAS LANDED"
+    ],
+    "url": "https://perl72.github.io/backfire-tracking/ldc-archive-2026-12-14.html",
+    "alt": "Red chrome promo card reading “The archive has landed.” Chains lower a giant filing cabinet through sparks toward a stone bunker.",
+    "caption": "Behold the filing cabinet with a blast radius. The LDC holdings were gathered into one shared repo and copied to GitHub. The archive page also carries the Avenger correction.",
+    "file": "cards/ldc-archive.png",
+    "dimensions_px": [
+      1280,
+      720
+    ]
+  }
+]

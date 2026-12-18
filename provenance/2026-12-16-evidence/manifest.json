@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "created": "2026-12-16",
+  "target": "/srv/agents/projects/ldc",
+  "requested_repo": "daystromjohn-wq/ldc",
+  "resolved_repo": "roadshowpractice/ldc",
+  "privacy": "Private staging only; no public repository upload.",
+  "entries": [
+    {
+      "path": "captures/iphone/2026-12-09/IMG_2121.PNG",
+      "sha256": "59219559adba0ad53307794b056e8f72ec1945fbdf9ee884d3b510c333fa6a18",
+      "bytes": 6187876,
+      "source": {
+        "name": "IMG_2121.PNG",
+        "url": "https://drive.google.com/file/d/1KxtR_zOUyWP2az018dcdwuNosYefaVMk/view?usp=drivesdk",
+        "updated_at": "2026-12-09T16:49:27.788Z",
+        "created_at": "2026-12-09T16:53:02.646Z"
+      },
+      "classification": "documentary_capture",
+      "collection_date": "2026-12-09",
+      "note": "Drive upload date, not original post date; capture content is not proof of claims."
+    },
+    {
+      "path": "captures/iphone/2026-12-09/IMG_2122.PNG",
+      "sha256": "f6f5a8ea27ac9f74cb27706d3cee6152299631a4ff91a51d60a8133bd4a783ec",
+      "bytes": 7821386,
+      "source": {
+        "name": "IMG_2122.PNG",
+        "url": "https://drive.google.com/file/d/1nxZaeBr5lavbDUgnnk32E42f4Vbo4Z7c/view?usp=drivesdk",
+        "updated_at": "2026-12-09T16:49:27.342Z",
+        "created_at": "2026-12-09T16:53:09.031Z"
+      },
+      "classification": "documentary_capture",
+      "collection_date": "2026-12-09",
+      "note": "Drive upload date, not original post date; capture content is not proof of claims."
+    },
+    {
+      "path": "captures/iphone/2026-12-09/IMG_2123.PNG",
+      "sha256": "e7d5a58435b3b1362d4ff04e433381af78db99231eb8560af988924bd4171310",
+      "bytes": 2728140,
+      "source": {
+        "name": "IMG_2123.PNG",
+        "url": "https://drive.google.com/file/d/1K1Wg6Dg5eaHSXxW80Nj-4UGfQb5-Etvv/view?usp=drivesdk",
+        "updated_at": "2026-12-09T16:49:26.744Z",
+        "created_at": "2026-12-09T16:53:15.586Z"
+      },
+      "classification": "documentary_capture",
+      "collection_date": "2026-12-09",
+      "note": "Drive upload date, not original post date; capture content is not proof of claims."
+    },
+    {
+      "path": "captures/iphone/2026-12-09/IMG_2124.PNG",
+      "sha256": "e957b857678f1783bda4bd778879b16fbde4cd64806fa04eb8fa167ff3556fcd",
+      "bytes": 5474220,
+      "source": {
+        "name": "IMG_2124.PNG",
+        "url": "https://drive.google.com/file/d/12he3KZeUYU6IWrX8uyAONC_stSHcikW6/view?usp=drivesdk",
+        "updated_at": "2026-12-09T16:49:26.412Z",
+        "created_at": "2026-12-09T16:53:26.235Z"
+      },
+      "classification": "documentary_capture",
+      "collection_date": "2026-12-09",
+      "note": "Drive upload date, not original post date; capture content is not proof of claims."
+    },
+    {
+      "path": "captures/iphone/2026-12-09/IMG_2125.PNG",
+      "sha256": "1b6abc8eb2ae7497da0739fa5e156350bba21e09914af36379b84fecb7c1add9",
+      "bytes": 5199291,
+      "source": {
+        "name": "IMG_2125.PNG",
+        "url": "https://drive.google.com/file/d/14iHOftvocR-NC44ztWvpMH_STo1fE64c/view?usp=drivesdk",
+        "updated_at": "2026-12-09T16:49:25.934Z",
+        "created_at": "2026-12-09T16:53:32.415Z"
+      },
+      "classification": "documentary_capture",
+      "collection_date": "2026-12-09",
+      "note": "Drive upload date, not original post date; capture content is not proof of claims."
+    },
+    {
+      "path": "captures/iphone/2026-12-09/IMG_2126.PNG",
+      "sha256": "6282041a61b9211fcd09ffd2b0a3691d0dfa0f3227f21114502c36758df1ac4b",
+      "bytes": 4991969,
+      "source": {
+        "name": "IMG_2126.PNG",
+        "url": "https://drive.google.com/file/d/1fYSZv0nwlZWwschie1ugPx5lGGbtbDWG/view?usp=drivesdk",
+        "updated_at": "2026-12-09T16:49:25.484Z",
+        "created_at": "2026-12-09T16:53:44.881Z"
+      },
+      "classification": "documentary_capture",
+      "collection_date": "2026-12-09",
+      "note": "Drive upload date, not original post date; capture content is not proof of claims."
+    },
+    {
+      "path": "captures/iphone/2026-12-09/IMG_2127.PNG",
+      "sha256": "b423271f497a101ba4509651a8cb1a4f648545acfd84bc1723cc26fa08245aa9",
+      "bytes": 3697198,
+      "source": {
+        "name": "IMG_2127.PNG",
+        "url": "https://drive.google.com/file/d/1_TFhzNLoUTgx6hXNnIJMk8iC_e5_S7Qt/view?usp=drivesdk",
+        "updated_at": "2026-12-09T16:49:25.005Z",
+        "created_at": "2026-12-09T16:53:38.324Z"
+      },
+      "classification": "documentary_capture",
+      "collection_date": "2026-12-09",
+      "note": "Drive upload date, not original post date; capture content is not proof of claims."
+    },
+    {
+      "path": "captures/iphone/2026-12-09/IMG_2128.PNG",
+      "sha256": "31bc1b21058a2b7bed6dbeee5fa0e885b7c8b353115f60fb9d1756617f24df14",
+      "bytes": 5245651,
+      "source": {
+        "name": "IMG_2128.PNG",
+        "url": "https://drive.google.com/file/d/1zNPODqO6WJkpdASvX6QOH56tYBlVa8GP/view?usp=drivesdk",
+        "updated_at": "2026-12-09T16:49:24.663Z",
+        "created_at": "2026-12-09T16:53:51.425Z"
+      },
+      "classification": "documentary_capture",
+      "collection_date": "2026-12-09",
+      "note": "Drive upload date, not original post date; capture content is not proof of claims."
+    },
+    {
+      "path": "captures/iphone/2026-12-09/IMG_2129.PNG",
+      "sha256": "aff160c64bb08c791f85cd553ad7683e7e906b33f0127b13727d58b78dec3390",
+      "bytes": 6038013,
+      "source": {
+        "name": "IMG_2129.PNG",
+        "url": "https://drive.google.com/file/d/1pwgYAcsD3fnSXjL1Raea08wd3zP0vnlk/view?usp=drivesdk",
+        "updated_at": "2026-12-09T16:49:24.169Z",
+        "created_at": "2026-12-09T16:54:18.854Z"
+      },
+      "classification": "documentary_capture",
+      "collection_date": "2026-12-09",
+      "note": "Drive upload date, not original post date; capture content is not proof of claims."
+    },
+    {
+      "path": "captures/iphone/2026-12-09/IMG_2130.PNG",
+      "sha256": "8ab356a4eebae1ca321efb70262be6712ec6c44ff1090f2addfdb0886713deb0",
+      "bytes": 4494314,
+      "source": {
+        "name": "IMG_2130.PNG",
+        "url": "https://drive.google.com/file/d/1eQGayxTzyCM83BOA0F1CCcpJKsNAYp5I/view?usp=drivesdk",
+        "updated_at": "2026-12-09T16:49:23.489Z",
+        "created_at": "2026-12-09T16:54:12.154Z"
+      },
+      "classification": "documentary_capture",
+      "collection_date": "2026-12-09",
+      "note": "Drive upload date, not original post date; capture content is not proof of claims."
+    },
+    {
+      "path": "captures/iphone/2026-12-09/IMG_2131.PNG",
+      "sha256": "434a95c3edbbeabc809e321e424ba3811cba31aa0844b671328e4c8242a700fb",
+      "bytes": 4881792,
+      "source": {
+        "name": "IMG_2131.PNG",
+        "url": "https://drive.google.com/file/d/12U3hmMKiGQtk74dkExO-MmuHnOUVSDmz/view?usp=drivesdk",
+        "updated_at": "2026-12-09T16:49:23.019Z",
+        "created_at": "2026-12-09T16:54:05.081Z"
+      },
+      "classification": "documentary_capture",
+      "collection_date": "2026-12-09",
+      "note": "Drive upload date, not original post date; capture content is not proof of claims."
+    },
+    {
+      "path": "captures/iphone/2026-12-09/IMG_2132.PNG",
+      "sha256": "5de35b721959de5bf4252e4a98b5e4263509123ea300612902a0b4834c5d9a6d",
+      "bytes": 5260366,
+      "source": {
+        "name": "IMG_2132.PNG",
+        "url": "https://drive.google.com/file/d/1xii3_Rs-QZtJtUoPwjsE1QS218XthqqE/view?usp=drivesdk",
+        "updated_at": "2026-12-09T16:49:22.531Z",
+        "created_at": "2026-12-09T16:53:57.602Z"
+      },
+      "classification": "documentary_capture",
+      "collection_date": "2026-12-09",
+      "note": "Drive upload date, not original post date; capture content is not proof of claims."
+    },
+    {
+      "path": "captures/iphone/2026-12-04/IMG_2018.PNG",
+      "sha256": "81723f1e7e12e7ff43667c808e41f2f51e654da2a9d5e8fe2b2263a936694255",
+      "bytes": 4325460,
+      "source": {
+        "name": "IMG_2018.PNG",
+        "url": "https://chatgpt.com/library?file_id=libfile_4af1a788e2f0819194bd83af3ce9b887&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+        "created_at": "2026-12-11T04:58:40.010599Z",
+        "library_file_id": "libfile_4af1a788e2f0819194bd83af3ce9b887"
+      },
+      "classification": "documentary_capture",
+      "collection_date": "2026-12-04",
+      "note": "December 4 import; relevant adjacent coverage, not proof of a connection."
+    },
+    {
+      "path": "captures/iphone/2026-12-04/IMG_2068.PNG",
+      "sha256": "3553df10b655343189f9f2d0d98f56f4ea42bbb8d5a168891c75b0146bfe9aeb",
+      "bytes": 7803980,
+      "source": {
+        "name": "IMG_2068.PNG",
+        "url": "https://chatgpt.com/library?file_id=libfile_ed30b96b3b3c8191a3e6f217b0b00fef&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+        "created_at": "2026-12-11T04:58:44.062621Z",
+        "library_file_id": "libfile_ed30b96b3b3c8191a3e6f217b0b00fef"
+      },
+      "classification": "documentary_capture",
+      "collection_date": "2026-12-04",
+      "note": "December 4 import; relevant adjacent coverage, not proof of a connection."
+    },
+    {
+      "path": "captures/iphone/2026-12-04/IMG_2069.PNG",
+      "sha256": "38ed690a77b5aad71a633ae136ba15779504b60a6f2405d360ae8ff8891aee0d",
+      "bytes": 7362489,
+      "source": {
+        "name": "IMG_2069.PNG",
+        "url": "https://chatgpt.com/library?file_id=libfile_a7d3c41298ec819196717dfe18ed3606&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+        "created_at": "2026-12-11T04:58:38.026080Z",
+        "library_file_id": "libfile_a7d3c41298ec819196717dfe18ed3606"
+      },
+      "classification": "documentary_capture",
+      "collection_date": "2026-12-04",
+      "note": "December 4 import; relevant adjacent coverage, not proof of a connection."
+    },
+    {
+      "path": "data/snapshots/latterdaychad_timeline_2026-10-16.jsonl",
+      "sha256": "4f0a4d79d514d4288c59fbdaca169c4ceab744c5edb1ef59db2b6fb8545753c0",
+      "bytes": 343269,
+      "source": {
+        "url": "https://github.com/roadshowpractice/ldc/blob/main/data/snapshots/latterdaychad_timeline_2026-10-16.jsonl"
+      },
+      "classification": "source_metadata",
+      "collection_date": "2026-10-16",
+      "note": "Fetched or materialized source data; GitHub TSV retrieval may append a trailing newline."
+    },
+    {
+      "path": "data/snapshots/latterdaychad_2026-12-13_reverse/latterdaychad_timeline.jsonl",
+      "sha256": "a324125703149b3d4598414b7a03ecb824071b40d1d6fa025a9068ebcc51901e",
+      "bytes": 21896,
+      "source": {
+        "url": "https://github.com/roadshowpractice/ldc/blob/main/data/snapshots/latterdaychad_2026-12-13_reverse/latterdaychad_timeline.jsonl"
+      },
+      "classification": "source_metadata",
+      "collection_date": "2026-12-13",
+      "note": "Fetched or materialized source data; GitHub TSV retrieval may append a trailing newline."
+    },
+    {
+      "path": "data/youtube/yt_meta_2026-12-13_videos.tsv",
+      "sha256": "6af1cc2e0fa63d07ecf5b256ce87d5f226cd05315e85b234e7709f82d2ff2377",
+      "bytes": 20544,
+      "source": {
+        "url": "https://github.com/roadshowpractice/ldc/blob/main/data/youtube/yt_meta_2026-12-13_videos.tsv"
+      },
+      "classification": "source_metadata",
+      "collection_date": "2026-12-13",
+      "note": "Fetched or materialized source data; GitHub TSV retrieval may append a trailing newline."
+    },
+    {
+      "path": "data/youtube/shorts_2026-12-13_manifest.tsv",
+      "sha256": "3115b2b080d6efabc5ce00633e6f787a24daff129ebc1296860a7d36f2ea4acf",
+      "bytes": 14590,
+      "source": {
+        "url": "https://github.com/roadshowpractice/ldc/blob/main/data/youtube/shorts_2026-12-13_manifest.tsv"
+      },
+      "classification": "source_metadata",
+      "collection_date": "2026-12-13",
+      "note": "Fetched or materialized source data; GitHub TSV retrieval may append a trailing newline."
+    },
+    {
+      "path": "data/evidence/ldc-evidence-ledger.jsonl",
+      "sha256": "afbf69cdd52f4985ad34257114562875291187ee512fb89ef4108c0a95abca12",
+      "bytes": 859701,
+      "source": {
+        "url": "https://chatgpt.com/library?file_id=libfile_514a36519b588191b1dd57a1a2d18a77&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25"
+      },
+      "classification": "source_metadata",
+      "collection_date": "2026-12-12",
+      "note": "Fetched or materialized source data; GitHub TSV retrieval may append a trailing newline."
+    },
+    {
+      "path": "derived/catalog.json",
+      "sha256": "a67a37cea340b063f014c19534274f523bd7f294a45ce4be8755d67a91ab7a2f",
+      "bytes": 1460674,
+      "source": {
+        "url": "https://ldc-holdings-private.sandyspruce3.chatgpt.site"
+      },
+      "classification": "derived_index",
+      "collection_date": "2026-12-16",
+      "note": "2,661 deduplicated record cards. Not original evidence."
+    }
+  ],
+  "contact_sheet_references": [
+    {
+      "name": "2026-12-05_iphone1_page_04.jpg",
+      "url": "https://chatgpt.com/library?file_id=libfile_eb8cfc3605e8819189d577644e8f6f5f&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+      "created_at": "2026-12-11T04:58:40.793098Z",
+      "library_file_id": "libfile_eb8cfc3605e8819189d577644e8f6f5f"
+    },
+    {
+      "name": "2026-12-05_iphone1_page_03.jpg",
+      "url": "https://chatgpt.com/library?file_id=libfile_24e969c146688191b3fb8ad78e94d61b&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+      "created_at": "2026-12-11T04:58:41.729857Z",
+      "library_file_id": "libfile_24e969c146688191b3fb8ad78e94d61b"
+    },
+    {
+      "name": "2026-12-05_iphone1_page_02.jpg",
+      "url": "https://chatgpt.com/library?file_id=libfile_55b10e8758b88191b3a4e854d0b45860&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+      "created_at": "2026-12-11T04:58:42.621532Z",
+      "library_file_id": "libfile_55b10e8758b88191b3a4e854d0b45860"
+    },
+    {
+      "name": "2026-12-05_iphone1_page_05.jpg",
+      "url": "https://chatgpt.com/library?file_id=libfile_06c400f929888191aa2f7c4e629c34bc&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+      "created_at": "2026-12-11T04:58:43.875882Z",
+      "library_file_id": "libfile_06c400f929888191aa2f7c4e629c34bc"
+    },
+    {
+      "name": "2026-12-05_iphone1_page_01.jpg",
+      "url": "https://chatgpt.com/library?file_id=libfile_3ee03695981c8191a0a55ffb23de6f8e&account_id=422c09f3-6f9d-4c4f-875a-3aa573aedf25",
+      "created_at": "2026-12-11T04:58:44.484345Z",
+      "library_file_id": "libfile_3ee03695981c8191a0a55ffb23de6f8e"
+    }
+  ],
+  "missing": [
+    "TB/JODER image not identified in December 4 contact sheets or December 9 captures.",
+    "February 2 2024 Instagram post IDs C21WUBJuKGz, C22k22puwfl, C22n6GyunSY present as metadata only.",
+    "13 December 15 YouTube video IDs not located."
+  ]
+}
